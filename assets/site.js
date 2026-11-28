@@ -358,7 +358,9 @@
     }
   });
 
-  if (langue !== 'fr') traduire(); else document.querySelectorAll('[data-langue="fr"]').forEach(function (b) { b.classList.add('active'); });
+  // En français aussi : les événements écrits en arabe ou en anglais ont une traduction française (data-tr-fr, data-tr-bloc="fr").
+  if (langue !== 'fr' || document.querySelector('[data-tr-fr],[data-tr-bloc="fr"]')) traduire();
+  if (langue === 'fr') document.querySelectorAll('[data-langue="fr"]').forEach(function (b) { b.classList.add('active'); });
 
   // ---- Grand écran : un clic sur un événement ouvre sa fiche dans un panneau à droite,
   // sans quitter la liste. Ctrl/Cmd+clic ou clic du milieu ouvrent toujours la vraie page.
