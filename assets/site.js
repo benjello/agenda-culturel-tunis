@@ -61,7 +61,7 @@
     return null;
   }
   function appliquerLibelles() {
-    if (langue !== 'fr' && !LIBELLES && !chargementLibelles) {
+    if (!LIBELLES && !chargementLibelles) {
       chargementLibelles = true;
       fetch((window.BASE || '/') + 'libelles.json').then(function (r) { return r.json(); })
         .then(function (j) { LIBELLES = j || {}; traduire(); }).catch(function () { LIBELLES = {}; });
@@ -78,7 +78,7 @@
       if (nd._orig === undefined) nd._orig = nd.nodeValue;
       var o = nd._orig, m = o.match(/^([\s·•|,:–—-]*)([\s\S]*?)([\s·•|,:–—-]*)$/);
       if (!m || !m[2]) return;
-      var r = langue !== 'fr' ? chercher(m[2], 0) : null;
+      var r = chercher(m[2], 0);
       var v = r ? m[1] + r + m[3] : o;
       if (nd.nodeValue !== v) nd.nodeValue = v;
     });
@@ -358,7 +358,9 @@
     }
   });
 
-  if (langue !== 'fr') traduire(); else document.querySelectorAll('[data-langue="fr"]').forEach(function (b) { b.classList.add('active'); });
+  // En français aussi : les événements écrits en arabe ou en anglais ont une traduction française (data-tr-fr, data-tr-bloc="fr").
+  if (langue !== 'fr' || document.querySelector('[data-tr-fr],[data-tr-bloc="fr"],.descriptif')) traduire();
+  if (langue === 'fr') document.querySelectorAll('[data-langue="fr"]').forEach(function (b) { b.classList.add('active'); });
 
   // ---- Grand écran : un clic sur un événement ouvre sa fiche dans un panneau à droite,
   // sans quitter la liste. Ctrl/Cmd+clic ou clic du milieu ouvrent toujours la vraie page.

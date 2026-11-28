@@ -821,6 +821,10 @@ class PresseDatesTitres(unittest.TestCase):
     def test_journal_jamais_en_autre(self):
         """Un article sans catégorie reconnue ou sans lieu n'est pas un événement : il est gardé comme article."""
         from scrapers.sources import presse
+        # Registre de lieux vide : le test ne dépend pas de _data/lieux.json (restauré depuis la branche « donnees »,
+        # où un lieu « Théâtre, Institut français de Sfax » reconnaissait le mot « Théâtre » du texte d'essai).
+        ancien, presse._NOMS = presse._NOMS, []
+        self.addCleanup(setattr, presse, "_NOMS", ancien)
         d = dt.date.today() + dt.timedelta(days=10)
         mois = list(commun.MOIS)[[v for v in commun.MOIS.values()].index(d.month)]
         xml = (f'<?xml version="1.0"?><rss><channel>'
