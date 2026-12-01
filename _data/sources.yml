@@ -234,16 +234,16 @@
 
 - id: cine-agora
   nom: L'Agora (La Marsa)
-  url: https://lagora.tn
+  url: https://www.lagoramarsa.tn/seances
   type: cinema
   genre: lieu
-  scraper: woocommerce_seances
+  scraper: agora_seances
   categorie: cinema
   actif: true
   options:
     lieu: "L'Agora Marsa"
     adresse: "La Marsa"
-  note: "Billetterie lagora.tn (WooCommerce) : chaque film avec ses séances, son prix, son affiche. Remplace Instagram, dont les publications « programme de la semaine » ne donnaient pas le titre du film."
+  note: "1er déc. 2026 : lagora.tn n'est plus qu'un aiguillage, la billetterie WooCommerce a disparu ; le site de La Marsa (lagoramarsa.tn, Next.js) liste les séances par jour sur /seances. Remplace Instagram, dont les publications « programme de la semaine » ne donnaient pas le titre du film."
 
 - id: ig-agora
   nom: L'Agora (Instagram)
@@ -797,7 +797,7 @@
   genre: presse
   scraper: presse
   categorie: autre
-  actif: true
+  actif: false  # 1er déc. 2026 : lapresse.tn refuse les connexions depuis GitHub Actions (ConnectionError depuis le 27 nov.) ; à reprendre si le site rouvre ou via un autre relais
   note: "Flux RSS de la rubrique Culture."
 
 - id: presse-tunisie-numerique
@@ -1921,7 +1921,8 @@
   scraper: presse
   categorie: autre
   actif: true
-  options:  # 20 nov. 2026 : le site répond 405 à l'en-tête navigateur, 200 avec cet en-tête (sonde GitHub Actions)
+  options:  # 1er déc. 2026 : 405 même avec ces en-têtes via requests (empreinte TLS de Python) ; 200 via curl
+    via: curl
     entetes:
       User-Agent: "Mozilla/5.0 (compatible; agenda-culturel-tunis)"
       Accept: "application/rss+xml, application/xml;q=0.9, */*;q=0.8"

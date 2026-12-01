@@ -28,6 +28,15 @@ Chantiers permanents, sans issue (fermées « non planifiées » le 20 nov. 2026
 relecture des entrées catégorie par catégorie (ex-#110), fiabiliser l'accès aux pages Facebook (ex-#112). Ils restent
 listés ici, sans case à cocher, pour que la synchro ne les signale pas.
 
+## Sources en panne (bilan du 1er déc. 2026)
+
+34 sources sur 106 sortaient en échec dans `_data/etat_sources.json`, mais 26 étaient déjà en pause (`actif: false`) : leur ancien
+échec est maintenant effacé de l'état à chaque passage. Restaient 8 actives : L'Agora (nouveau site lagoramarsa.tn, lecteur
+`agora_seances`), ambassade des États-Unis (curl), La Presse (mise en pause), et quatre pages Facebook/Instagram (Ciné 350, Steppers,
+Agorgi Gallery, Yosr Ben Ammar) où Apify répond `no_items` (page vide ou privée) : rien à réparer côté code, à surveiller
+(l'alerte « Sources en panne » s'ouvre seule après 2 jours). Pathé Tunis City / Azur City : pathe.tn bloque GitHub, couvert par tunis.events.
+Institut français : agenda en JavaScript, couvert par `ift-pdf`.
+
 ## Données hors git (#136)
 
 Les données générées vont sur la branche `donnees` (un seul commit remplacé à chaque passage) ; `main` ne garde que le code.
@@ -164,7 +173,7 @@ sans heure par source apparaît sur la page Sources et dans `_data/etat_sources.
 - [ ] Issues « fiche » : traitées à la main pour l'instant (`_data/artistes.yml`, `_data/types_lieux.yml`, `_data/lieux_alias.yml`) ; à automatiser si elles sont nombreuses.
 - [x] Critiques de films : lien Letterboxd à côté d'IMDb (identifiant Wikidata P6127, jamais de lien vide). À faire : AlloCiné.
 - [ ] Brancher les sources « à étudier ».
-- [ ] [#153](https://github.com/benjello/agenda-culturel-tunis/issues/153) Presse : activés le 18 nov. 2026 après sonde (workflow « Tester des sources ») : Africanmanager, Mosaïque FM (français) (lus sans erreur, 0 événement au premier passage) ; ambassade des États-Unis réactivée le 20 nov. avec un en-tête propre à la source (option `entetes`, 200 depuis GitHub Actions). Écartés (resondés le 20 nov.) : Le Temps (délai dépassé), Business News (404), TAP (certificat), WebManagerCenter (pas de flux), Tunisie Numérique (tous ses flux renvoient la page d'accueil). L'Art Rue : scraper HTML `lartrue` écrit le 23 nov. 2026 (agenda quasi vide ce jour-là : à relire au prochain temps fort). Reste : Dream City (`dreamcity.tn` ne résout pas : domaine à trouver), Goethe/Japon (403).
+- [ ] [#153](https://github.com/benjello/agenda-culturel-tunis/issues/153) Presse : activés le 18 nov. 2026 après sonde (workflow « Tester des sources ») : Africanmanager, Mosaïque FM (français) (lus sans erreur, 0 événement au premier passage) ; ambassade des États-Unis réactivée le 20 nov. avec un en-tête propre à la source (option `entetes`, 200 depuis GitHub Actions). Écartés (resondés le 20 nov.) : Le Temps (délai dépassé), Business News (404), TAP (certificat), WebManagerCenter (pas de flux), Tunisie Numérique (tous ses flux renvoient la page d'accueil). L'Art Rue : scraper HTML `lartrue` écrit le 23 nov. 2026 (agenda quasi vide ce jour-là : à relire au prochain temps fort). Reste : Dream City (`dreamcity.tn` ne résout pas : domaine à trouver), Goethe/Japon (403). Le 1er déc. 2026 : ambassade des États-Unis lue par curl (option `via: curl`, `requests` reçoit 405 à cause de l'empreinte TLS) ; La Presse en pause (lapresse.tn refuse les connexions depuis GitHub Actions depuis le 27 nov.).
 - [ ] Synopsis des films : après le prochain passage des scrapers, compter les films sans synopsis
   (`_data/films.json`, champ `synopsis`). S'il en manque beaucoup, choisir une clé :
   **TMDb** (synopsis riches en français, inscription plus longue, conditions « usage personnel »)

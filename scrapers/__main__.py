@@ -87,6 +87,11 @@ def main(argv=None) -> int:
             print(f"✗ {s['id']} : {e['erreur']}", file=sys.stderr)
             if args.debug:
                 traceback.print_exc()
+    # Une source mise en pause n'est plus lue : son ancien échec ne doit pas compter comme une panne.
+    for s in charger_sources():
+        if not s.get("actif", True) and s["id"] in etat:
+            for cle in ("ok", "erreur", "panne_depuis", "attente"):
+                etat[s["id"]].pop(cle, None)
     ecrire_etat(etat)
     n = doublons.marquer(charger_sources())
     nfest = festivals.rattacher(yaml.safe_load((RACINE / "_data" / "festivals.yml").read_text()) or [],

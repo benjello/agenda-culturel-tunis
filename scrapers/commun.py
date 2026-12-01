@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import subprocess
 import re
 import time
 import unicodedata
@@ -38,6 +39,18 @@ _session.headers.update(ENTETES)
 class EnAttente(Exception):
     """La source n'a pas pu être lue, mais ce n'est pas une panne du site
     (clé d'accès pas encore configurée…). Les événements déjà récupérés sont gardés."""
+
+
+def telecharger_curl(url: str, entetes: dict | None = None) -> str:
+    """Télécharge avec curl : certains sites (tn.usembassy.gov) répondent 405 à l'empreinte TLS
+    de Python mais 200 à celle de curl, avec les mêmes en-têtes."""
+    cmd = ["curl", "-sSL", "--fail", "-m", "30", "--compressed"]
+    for nom, valeur in (entetes or {}).items():
+        cmd += ["-H", f"{nom}: {valeur}"]
+    r = subprocess.run(cmd + [url], capture_output=True, timeout=45)
+    if r.returncode:
+        raise RuntimeError(f"curl : code {r.returncode} ({r.stderr.decode(errors='replace').strip()[:150]})")
+    return r.stdout.decode("utf-8", errors="replace")
 
 
 def telecharger(url: str, entetes: dict | None = None) -> str:
