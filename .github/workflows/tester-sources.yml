@@ -9,6 +9,10 @@ on:
         description: "Adresses à sonder, séparées par des espaces"
         required: false
         default: ""
+      extrait:
+        description: "Nombre de caractères du début de page à afficher (300 par défaut ; 'liens' = liste des liens, 'next' = données JSON Next.js)"
+        required: false
+        default: "300"
       sources:
         description: "Ids de sources du registre à lancer (lecture seule), séparés par des espaces"
         required: false
@@ -31,11 +35,16 @@ jobs:
       - name: Sonder les adresses
         env:
           ADRESSES: ${{ inputs.adresses }}
+          EXTRAIT: ${{ inputs.extrait }}
         run: |
           for u in $ADRESSES; do
             echo "=== $u"
             curl -sSL -m 20 -A "Mozilla/5.0 (compatible; agenda-culturel-tunis)" -o /tmp/p.out -w "code=%{http_code} type=%{content_type} taille=%{size_download} final=%{url_effective}\n" "$u" || echo "échec curl"
-            head -c 300 /tmp/p.out | tr '\n' ' '; echo
+            case "$EXTRAIT" in
+              liens) grep -o -E 'href="[^"]+"' /tmp/p.out | sort -u | head -150 ;;
+              next) grep -o -E '<script id="__NEXT_DATA__"[^<]*' /tmp/p.out | head -c 6000; grep -o -E '(api|/_next/data|supabase|firebase|graphql)[^"\\ ]{0,120}' /tmp/p.out | sort -u | head -40 ;;
+              *) head -c "${EXTRAIT:-300}" /tmp/p.out | tr '\n' ' '; echo ;;
+            esac
             echo "items/entrées : $(grep -o -E '<item>|<entry>|<item ' /tmp/p.out | wc -l)"
           done | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Lancer des sources du registre (sans rien enregistrer)
