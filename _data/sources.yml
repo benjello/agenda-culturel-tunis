@@ -797,7 +797,7 @@
   genre: presse
   scraper: presse
   categorie: autre
-  actif: true
+  actif: false  # 1er déc. 2026 : lapresse.tn refuse les connexions depuis GitHub Actions (ConnectionError depuis le 27 nov.) ; à reprendre si le site rouvre ou via un autre relais
   note: "Flux RSS de la rubrique Culture."
 
 - id: presse-tunisie-numerique
