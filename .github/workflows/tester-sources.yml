@@ -41,6 +41,7 @@ jobs:
             echo "=== $u"
             curl -sSL -m 20 -A "Mozilla/5.0 (compatible; agenda-culturel-tunis)" -o /tmp/p.out -w "code=%{http_code} type=%{content_type} taille=%{size_download} final=%{url_effective}\n" "$u" || echo "échec curl"
             case "$EXTRAIT" in
+              corps) python3 -m scrapers.sonder_corps /tmp/p.out 8000 ;;
               liens) grep -o -E 'href="[^"]+"' /tmp/p.out | sort -u | head -150 ;;
               next) grep -o -E '<script id="__NEXT_DATA__"[^<]*' /tmp/p.out | head -c 6000; grep -o -E '(api|/_next/data|supabase|firebase|graphql)[^"\\ ]{0,120}' /tmp/p.out | sort -u | head -40 ;;
               *) head -c "${EXTRAIT:-300}" /tmp/p.out | tr '\n' ' '; echo ;;
