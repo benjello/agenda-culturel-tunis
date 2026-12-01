@@ -234,16 +234,16 @@
 
 - id: cine-agora
   nom: L'Agora (La Marsa)
-  url: https://lagora.tn
+  url: https://www.lagoramarsa.tn/seances
   type: cinema
   genre: lieu
-  scraper: woocommerce_seances
+  scraper: agora_seances
   categorie: cinema
   actif: true
   options:
     lieu: "L'Agora Marsa"
     adresse: "La Marsa"
-  note: "Billetterie lagora.tn (WooCommerce) : chaque film avec ses séances, son prix, son affiche. Remplace Instagram, dont les publications « programme de la semaine » ne donnaient pas le titre du film."
+  note: "1er déc. 2026 : lagora.tn n'est plus qu'un aiguillage, la billetterie WooCommerce a disparu ; le site de La Marsa (lagoramarsa.tn, Next.js) liste les séances par jour sur /seances. Remplace Instagram, dont les publications « programme de la semaine » ne donnaient pas le titre du film."
 
 - id: ig-agora
   nom: L'Agora (Instagram)

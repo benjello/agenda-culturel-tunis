@@ -1211,6 +1211,22 @@ class Agora(unittest.TestCase):
         self.assertEqual((e.titre, e.debut, e.prix, e.film), ("L’Île des Souvenirs", dt.datetime(2026, 11, 1, 15), "13 DT", True))
 
 
+class AgoraSeances(unittest.TestCase):
+    def test_page_seances_next(self):
+        import datetime as dt
+        from pathlib import Path
+        from scrapers.sources.agora_seances import depuis_page
+        html = (Path(__file__).parent / "fixtures" / "agora-seances.html").read_text(encoding="utf-8")
+        evts = depuis_page(html, {"nom": "L'Agora", "url": "https://www.lagoramarsa.tn/seances",
+                                  "options": {"lieu": "L'Agora Marsa"}}, dt.date(2026, 12, 1))
+        par_titre = {e.titre: e for e in evts}
+        self.assertEqual(set(par_titre), {"UN MONDE FRAGILE ET MERVEILLEUX", "Paper Tiger"})
+        m = par_titre["UN MONDE FRAGILE ET MERVEILLEUX"]
+        self.assertEqual(m.seances, [dt.datetime(2026, 12, 1, 19), dt.datetime(2026, 12, 2, 21)])
+        self.assertEqual(m.image, "https://www.lagoramarsa.tn/affiches/monde-fragile.png")
+        self.assertTrue(m.film)
+
+
 class Expositions(unittest.TestCase):
     def test_expo_vernissage_passe(self):
         import datetime as dt

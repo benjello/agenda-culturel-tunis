@@ -45,7 +45,9 @@ def telecharger(url: str, entetes: dict | None = None) -> str:
     # (2 s, 5 s) avant d'abandonner. Les erreurs HTTP (404, 403…) ne sont pas réessayées.
     for attente in (2, 5, None):
         try:
-            r = _session.get(url, timeout=30, headers=entetes)
+            # En-têtes propres à une source : envoyés seuls, sans ceux de la session
+            # (certains sites répondent 405 à « Accept-Language » ou au navigateur complet).
+            r = requests.get(url, timeout=30, headers=entetes) if entetes else _session.get(url, timeout=30)
             break
         except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
             if attente is None:
