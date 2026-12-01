@@ -1921,7 +1921,8 @@
   scraper: presse
   categorie: autre
   actif: true
-  options:  # 20 nov. 2026 : le site répond 405 à l'en-tête navigateur, 200 avec cet en-tête (sonde GitHub Actions)
+  options:  # 1er déc. 2026 : 405 même avec ces en-têtes via requests (empreinte TLS de Python) ; 200 via curl
+    via: curl
     entetes:
       User-Agent: "Mozilla/5.0 (compatible; agenda-culturel-tunis)"
       Accept: "application/rss+xml, application/xml;q=0.9, */*;q=0.8"

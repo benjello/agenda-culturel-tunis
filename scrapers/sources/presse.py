@@ -28,7 +28,7 @@ import xml.etree.ElementTree as ET
 
 from bs4 import BeautifulSoup
 
-from ..commun import Evenement, slug, categorie_du_titre, prix_du_texte, propre, resume, telecharger, toutes_dates
+from ..commun import Evenement, slug, categorie_du_titre, prix_du_texte, propre, resume, telecharger, telecharger_curl, toutes_dates
 from ..commun import MOIS, RACINE
 from ..lecteurs import _annee, jours_sans_annee, periode
 from .rss import _racine
@@ -325,7 +325,9 @@ def articles_de_film(xml: str, source: dict) -> list[dict]:
 
 
 def recuperer(source: dict) -> list[Evenement]:
-    xml = telecharger(source["url"], (source.get("options") or {}).get("entetes"))
+    o = source.get("options") or {}
+    lire = telecharger_curl if o.get("via") == "curl" else telecharger
+    xml = lire(source["url"], o.get("entetes"))
     if not _items(xml):
         raise RuntimeError("flux vide ou illisible")
     if source.get("genre") == "presse":
