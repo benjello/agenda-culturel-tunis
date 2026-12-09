@@ -530,7 +530,7 @@
   genre: collectif
   scraper: facebook_programmes
   categorie: musique
-  actif: true
+  actif: false
   tous_les_jours: 3
   options:
     page: https://www.facebook.com/profile.php?id=61595612945174
@@ -753,7 +753,7 @@
   genre: festival
   scraper: instagram
   categorie: musique
-  actif: true
+  actif: false
   tous_les_jours: 3
   options:
     compte: "fabrika_festival"
@@ -1455,7 +1455,7 @@
   genre: festival
   scraper: instagram
   categorie: conference
-  actif: true
+  actif: false
   tous_les_jours: 3
   options:
     compte: "tunisiapodcastsfestival"
@@ -1485,7 +1485,7 @@
   genre: collectif
   scraper: instagram
   categorie: cinema
-  actif: true
+  actif: false
   tous_les_jours: 3
   options:
     compte: "cineclub_de_tunis"
