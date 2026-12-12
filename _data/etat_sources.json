@@ -1,0 +1,897 @@
+{
+  "beit-al-hikma": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 2,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 2
+  },
+  "cine-360": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 3,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "cine-agora": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 2,
+    "ok": true,
+    "premier_passage": "2026-11-01T10:35:29"
+  },
+  "cine-agora-djerba": {
+    "dernier_passage": "2026-11-17T11:59:33",
+    "premier_passage": "2026-11-02T19:18:01"
+  },
+  "cine-alhambra": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "cine-amilcar": {
+    "attente": null,
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "cine-colisee": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 3,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "cine-madart": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 3,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "cine-vog": {
+    "attente": null,
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "el-teatro": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 0
+  },
+  "fb-61595612945174": {
+    "dernier_non_vide": "2026-11-08T11:55:12",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-11-24T15:51:36",
+    "nb": 0,
+    "premier_passage": "2026-11-02T11:54:47"
+  },
+  "fb-ajst": {
+    "attente": null,
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "fb-al-kitab": {
+    "attente": null,
+    "dernier_non_vide": "2026-11-26T15:10:03",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "fb-artisto": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-03T04:58:34",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "fb-cav-rades": {
+    "dernier_passage": "2026-11-17T11:59:33",
+    "dernier_succes": "2026-11-08T11:55:12",
+    "nb": 0,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "fb-central-tunis": {
+    "dernier_passage": "2026-11-01T08:00:14"
+  },
+  "fb-centre-421": {
+    "dernier_passage": "2026-11-01T08:00:14"
+  },
+  "fb-cite-sciences": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 4,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49",
+    "sans_heure": 3
+  },
+  "fb-club-tahar-haddad": {
+    "dernier_passage": "2026-11-01T08:00:14"
+  },
+  "fb-cr-gabes": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 3,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 2
+  },
+  "fb-cr-kef": {
+    "attente": null,
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-01T10:35:29"
+  },
+  "fb-cr-mahdia": {
+    "attente": null,
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-01T10:35:29"
+  },
+  "fb-cr-manouba": {
+    "attente": null,
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-01T10:35:29"
+  },
+  "fb-cr-medenine": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 3,
+    "ok": true,
+    "premier_passage": "2026-11-01T10:35:29",
+    "sans_heure": 2
+  },
+  "fb-cr-sfax": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 4,
+    "ok": true,
+    "premier_passage": "2026-11-01T10:35:29",
+    "sans_heure": 4
+  },
+  "fb-cr-sidibouzid": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-01T23:49:41",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-01T10:35:29"
+  },
+  "fb-cr-sousse": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 3,
+    "ok": true,
+    "premier_passage": "2026-11-01T10:35:29",
+    "sans_heure": 2
+  },
+  "fb-eddisco": {
+    "dernier_passage": "2026-11-01T08:00:14"
+  },
+  "fb-empreinte": {
+    "dernier_passage": "2026-11-01T08:00:14"
+  },
+  "fb-ifest": {
+    "dernier_passage": "2026-11-17T11:59:33",
+    "dernier_succes": "2026-11-11T13:08:42",
+    "nb": 0,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "fb-ift-facebook": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 3,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49",
+    "sans_heure": 0
+  },
+  "fb-liberthe": {
+    "dernier_passage": "2026-11-01T08:00:14"
+  },
+  "fb-maison-image": {
+    "dernier_passage": "2026-11-01T08:00:14"
+  },
+  "fb-regards-croises": {
+    "dernier_passage": "2026-11-01T08:00:14"
+  },
+  "ftcc": {
+    "attente": null,
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41"
+  },
+  "goethe-tunis": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-01T13:29:52",
+    "sans_heure": 1
+  },
+  "ift-pdf": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 22,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 3
+  },
+  "ig-agora": {
+    "dernier_non_vide": "2026-11-02T12:15:38",
+    "dernier_passage": "2026-11-02T12:15:38",
+    "dernier_succes": "2026-11-02T12:15:38",
+    "nb": 2,
+    "premier_passage": "2026-11-02T12:15:38"
+  },
+  "ig-agora-djerba": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 2,
+    "ok": true,
+    "premier_passage": "2026-11-02T11:54:47",
+    "sans_heure": 2
+  },
+  "ig-agorgi-gallery": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-01T10:35:29"
+  },
+  "ig-al-kitab": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49",
+    "sans_heure": 0
+  },
+  "ig-archivart": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 5,
+    "ok": true,
+    "premier_passage": "2026-11-02T19:18:01"
+  },
+  "ig-atast": {
+    "dernier_passage": "2026-11-02T11:54:47",
+    "premier_passage": "2026-11-02T11:54:47"
+  },
+  "ig-b7l9": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "ig-balaclava": {
+    "dernier_passage": "2026-11-01T08:00:14"
+  },
+  "ig-bardo": {
+    "attente": null,
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T11:54:47"
+  },
+  "ig-cavr-rades": {
+    "dernier_passage": "2026-11-17T11:59:33",
+    "premier_passage": "2026-11-02T19:18:01"
+  },
+  "ig-chantarts-sfax": {
+    "dernier_passage": "2026-11-01T11:53:01",
+    "premier_passage": "2026-11-01T11:53:01"
+  },
+  "ig-cineclub-tunis": {
+    "dernier_passage": "2026-12-07T16:57:16",
+    "dernier_succes": "2026-12-07T16:57:16",
+    "nb": 0,
+    "premier_passage": "2026-11-02T10:11:41"
+  },
+  "ig-cinemadart": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 2,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49",
+    "sans_heure": 2
+  },
+  "ig-cite-sciences": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-02T11:54:47",
+    "sans_heure": 1
+  },
+  "ig-creative-hub-sbs": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-06T14:23:04",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T19:18:01"
+  },
+  "ig-downtown-vibes": {
+    "dernier_passage": "2026-11-17T11:59:33",
+    "dernier_succes": "2026-11-11T13:08:42",
+    "nb": 0,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "ig-echos-electrik": {
+    "attente": null,
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T11:54:47"
+  },
+  "ig-eddisco": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49",
+    "sans_heure": 0
+  },
+  "ig-entre-les-rives": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-10T20:50:57",
+    "dernier_passage": "2026-12-10T20:50:57",
+    "dernier_succes": "2026-12-10T20:50:57",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-01T11:53:01",
+    "sans_heure": 0
+  },
+  "ig-fabrika": {
+    "dernier_non_vide": "2026-11-20T13:59:13",
+    "dernier_passage": "2026-12-07T16:57:16",
+    "dernier_succes": "2026-12-07T16:57:16",
+    "nb": 0,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "ig-festival-oasis-tozeur": {
+    "dernier_passage": "2026-11-01T11:53:01",
+    "premier_passage": "2026-11-01T11:53:01"
+  },
+  "ig-fics-ksar-ghilane": {
+    "attente": null,
+    "dernier_non_vide": "2026-11-30T16:52:48",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41"
+  },
+  "ig-ftca": {
+    "dernier_passage": "2026-11-17T11:59:33",
+    "premier_passage": "2026-11-02T10:11:41"
+  },
+  "ig-ftcc": {
+    "dernier_passage": "2026-11-02T12:15:38",
+    "premier_passage": "2026-11-02T12:15:38"
+  },
+  "ig-galerie-insular": {
+    "dernier_non_vide": "2026-11-10T13:27:11",
+    "dernier_passage": "2026-11-17T11:59:33",
+    "dernier_succes": "2026-11-10T13:27:11",
+    "nb": 1,
+    "premier_passage": "2026-11-02T11:54:47"
+  },
+  "ig-habibi-downtown": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49",
+    "sans_heure": 0
+  },
+  "ig-hamdi-ryder": {
+    "attente": null,
+    "dernier_non_vide": "2026-11-26T15:10:03",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "ig-jaou-tunis": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "ig-jcc": {
+    "attente": null,
+    "dernier_non_vide": "2026-11-01T09:29:54",
+    "dernier_passage": "2026-12-10T20:50:57",
+    "dernier_succes": "2026-12-10T20:50:57",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-01T11:53:01"
+  },
+  "ig-kadhem": {
+    "dernier_passage": "2026-11-17T11:59:33",
+    "dernier_succes": "2026-11-11T12:51:38",
+    "nb": 0,
+    "premier_passage": "2026-11-04T12:58:49"
+  },
+  "ig-kenza-tritar": {
+    "attente": null,
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-21T13:27:05"
+  },
+  "ig-la-boite": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-10T20:50:57",
+    "dernier_passage": "2026-12-10T20:50:57",
+    "dernier_succes": "2026-12-10T20:50:57",
+    "erreur": null,
+    "nb": 5,
+    "ok": true,
+    "premier_passage": "2026-11-01T11:53:01"
+  },
+  "ig-lart-rue": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-06T14:23:04",
+    "dernier_passage": "2026-12-10T20:50:57",
+    "dernier_succes": "2026-12-10T20:50:57",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T11:54:47"
+  },
+  "ig-le32bis": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-10T20:50:57",
+    "dernier_passage": "2026-12-10T20:50:57",
+    "dernier_succes": "2026-12-10T20:50:57",
+    "erreur": null,
+    "nb": 5,
+    "ok": true,
+    "premier_passage": "2026-11-02T19:18:01",
+    "sans_heure": 1
+  },
+  "ig-rock-n-rolla": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-10T20:50:57",
+    "dernier_passage": "2026-12-10T20:50:57",
+    "dernier_succes": "2026-12-10T20:50:57",
+    "erreur": null,
+    "nb": 3,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49",
+    "sans_heure": 0
+  },
+  "ig-rosalux-afrique-nord": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-08T16:39:43",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-08T16:39:43",
+    "erreur": "RuntimeError: Apify : {'url': 'https://www.instagram.com/rosalux_northafrica/', 'inputUrl': 'https://www.instagram.com/rosalux_northafrica/', 'requestErrorMessages': [], 'error': 'no_items', 'errorDescription': 'Empty or private data for provided input'}",
+    "nb": 2,
+    "ok": false,
+    "panne_depuis": "2026-12-11T21:56:27",
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 2
+  },
+  "ig-shanti": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-04T12:58:49",
+    "sans_heure": 1
+  },
+  "ig-sousse-culturelle": {
+    "dernier_passage": "2026-11-01T11:53:01",
+    "premier_passage": "2026-11-01T11:53:01"
+  },
+  "ig-syndicate-of-love": {
+    "dernier_passage": "2026-11-01T08:00:14"
+  },
+  "ig-theatre-national": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 5,
+    "ok": true,
+    "premier_passage": "2026-11-01T11:53:01",
+    "sans_heure": 4
+  },
+  "ig-tounes-wijhetouna": {
+    "attente": null,
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T11:54:47"
+  },
+  "ig-tunisia-podcasts-festival": {
+    "dernier_non_vide": "2026-11-02T10:11:41",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-03T04:58:34",
+    "nb": 0,
+    "premier_passage": "2026-11-02T10:11:41"
+  },
+  "ig-violon-bleu": {
+    "attente": null,
+    "dernier_non_vide": "2026-11-23T15:56:25",
+    "dernier_passage": "2026-12-09T18:56:00",
+    "dernier_succes": "2026-12-09T18:56:00",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T11:54:47"
+  },
+  "ig-yosr-ben-ammar": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-10T20:50:57",
+    "dernier_passage": "2026-12-10T20:50:57",
+    "dernier_succes": "2026-12-10T20:50:57",
+    "erreur": null,
+    "nb": 3,
+    "ok": true,
+    "premier_passage": "2026-11-02T19:18:01"
+  },
+  "institut-francais": {
+    "dernier_passage": "2026-11-01T07:45:18"
+  },
+  "irmc": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-05T14:19:21",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41"
+  },
+  "kapitalis-cite-sciences": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 1
+  },
+  "lartrue": {
+    "attente": null,
+    "dernier_non_vide": "2026-11-26T15:10:03",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-10T20:50:57",
+    "erreur": "ConnectTimeout: HTTPSConnectionPool(host='lartrue.org', port=443): Max retries exceeded with url: /fr/agenda (Caused by ConnectTimeoutError(<HTTPSConnection(host='lartrue.org', port=443) at 0x703d66c1d1c0>, 'Connection to lartrue.org timed out. (connect timeout=30)'))",
+    "nb": 0,
+    "ok": false,
+    "panne_depuis": "2026-12-11T21:56:27",
+    "premier_passage": "2026-11-23T20:01:01"
+  },
+  "opera-tunis": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-06T14:23:04",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41"
+  },
+  "pathe-azur-city": {
+    "dernier_passage": "2026-11-01T06:51:29"
+  },
+  "pathe-tunis-city": {
+    "dernier_passage": "2026-11-01T06:51:29"
+  },
+  "presse-africanmanager": {
+    "attente": null,
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-18T16:37:33"
+  },
+  "presse-ambassade-usa": {
+    "attente": null,
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-18T16:37:33"
+  },
+  "presse-economiste-maghrebin": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 1
+  },
+  "presse-kapitalis": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-09T18:56:00",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41"
+  },
+  "presse-kapitalis-ar": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 1,
+    "ok": true,
+    "premier_passage": "2026-11-08T15:43:37",
+    "sans_heure": 1
+  },
+  "presse-lapresse": {
+    "dernier_non_vide": "2026-11-26T15:10:03",
+    "dernier_passage": "2026-11-30T16:52:48",
+    "dernier_succes": "2026-11-26T15:10:03",
+    "nb": 2,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 1
+  },
+  "presse-leaders": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-10T20:50:57",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41"
+  },
+  "presse-mosaique-ar": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-10T20:50:57",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-08T15:43:37"
+  },
+  "presse-mosaique-fr": {
+    "attente": null,
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-18T16:37:33"
+  },
+  "presse-realites": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 5,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 4
+  },
+  "presse-tunisie-numerique": {
+    "dernier_passage": "2026-11-18T16:30:44",
+    "premier_passage": "2026-11-18T16:30:44"
+  },
+  "presse-webdo": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 2,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 1
+  },
+  "resident-advisor": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 2,
+    "ok": true,
+    "premier_passage": "2026-11-01T10:35:29",
+    "sans_heure": 0
+  },
+  "sat-astronomie": {
+    "attente": null,
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-03T04:58:34",
+    "erreur": "HTTPError: 404 Client Error: Not Found for url: https://www.sat.org.tn/feed/",
+    "nb": 0,
+    "ok": false,
+    "panne_depuis": "2026-12-04T05:55:31",
+    "premier_passage": "2026-11-02T10:11:41"
+  },
+  "teskerti": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 37,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 0
+  },
+  "tn-agenda-du-jour": {
+    "attente": null,
+    "dernier_passage": "2026-12-12T03:47:13",
+    "dernier_succes": "2026-12-12T03:47:13",
+    "erreur": null,
+    "nb": 0,
+    "ok": true,
+    "premier_passage": "2026-11-01T11:53:01"
+  },
+  "tunis-events": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 20,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41",
+    "sans_heure": 0
+  },
+  "tunis-events-cinema": {
+    "attente": null,
+    "dernier_non_vide": "2026-12-11T21:56:27",
+    "dernier_passage": "2026-12-11T21:56:27",
+    "dernier_succes": "2026-12-11T21:56:27",
+    "erreur": null,
+    "nb": 23,
+    "ok": true,
+    "premier_passage": "2026-11-02T10:11:41"
+  }
+}

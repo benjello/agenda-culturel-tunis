@@ -1,0 +1,812 @@
+{
+ "_bilan": {
+  "autre fiche": 0,
+  "cassees": 0,
+  "categorie": 0,
+  "copiees": 0,
+  "date": "2026-12-12T03:48:06",
+  "images": 109,
+  "lien": 0,
+  "lieu": 0
+ },
+ "assets/images/010bef54b1c7.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/027b0e107f90.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/0be05384217e.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/0be28d505775.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/0d677d46ca73.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/10bf0b409865.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/114fe3259ed5.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/12c90ac18eef.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/1c5de279d5a4.webp": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/21d25efdad9c.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/26d2c2f5f164.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/2ad4e2f7d48a.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/2bc3b8f4ef48.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/2ffb7e234546.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/33e5e95138ee.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/3aa88678c7c4.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/3dab5fe7c669.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/49f3a28bfc31.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/4c49a95d3dcd.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/4d3206566589.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/6183a6d14a92.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/6263ba42c484.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/6a0ce6bb60ba.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/6eee6cb7bf40.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/6f07fdcae49d.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/702e46bff585.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/712f21b23881.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/74aae2fbfa8e.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/7c3bc8565325.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/812dc9151335.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/82d865d7d7e3.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/8e783c2c3351.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/90df52b196d1.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/91ad5b4abe4e.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/9d246d66015f.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/a3ac0da70c56.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/aec66595d2ef.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/b1f93d6aa20f.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/b2ccfade2050.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/b2fc4d93ee39.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/b9b845b5e2eb.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/c784fc229119.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/c8e6262debdc.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/c9f24fc5db58.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/de52dd52634c.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/e9edecdba102.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/ebc6a8d8a7a9.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/efdb5d7abf00.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/f3b68c2d2468.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/f67b78694854.avif": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/f9371cde729e.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/images/ff447d42d9fe.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cite-sciences/0675daab0bd0.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cite-sciences/2bddeb6e4323.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cite-sciences/5921ab429778.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cite-sciences/d2ab179aef4b.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-gabes/3ed4c0498abd.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-gabes/978abffda3a8.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-gabes/de57ab961ba5.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-medenine/67dcc08afe3f.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-medenine/8ddf1fc863bb.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-medenine/94bf697e263e.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-sfax/2ce3ef50f26d.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-sfax/6f2058e65b14.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-sfax/b8b8676e9429.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-sousse/74759ec2e5fc.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-sousse/7ccdba14814f.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-cr-sousse/832bf9584620.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-ift-facebook/b7feaa130139.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/fb-ift-facebook/d8d127eaae18.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-agora-djerba/bcde91f177a6.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-agora-djerba/fe9f1b4885d3.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-agorgi-gallery/b8be19314c51.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-al-kitab/1cf0b47be9a5.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-archivart/28a8afbff3d4.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-archivart/9e67c74558ef.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-archivart/b8b19c510058.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-archivart/cabcc72482c5.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-archivart/e5f852390bfd.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-b7l9/74e97bce5d1b.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-cinemadart/d07775c38110.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-cite-sciences/c6feb6648217.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-eddisco/6f6443516fdb.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-entre-les-rives/15d2d259b5f4.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-galerie-insular/441367072604.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-habibi-downtown/0c1803e619e7.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-jaou-tunis/74e97bce5d1b.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-la-boite/12df91174b15.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-la-boite/270d7a4e86ea.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-la-boite/5a0ac9fd9ab4.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-la-boite/a0b72d0872b2.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-la-boite/bfbaf16ac281.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-le32bis/2806688b008e.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-le32bis/6b929405fbbc.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-le32bis/a503059c8f8b.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-le32bis/a839d6ea8557.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-rock-n-rolla/09c84444b35d.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-rock-n-rolla/0e27077d87c0.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-rock-n-rolla/602044c16f9d.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-rosalux-afrique-nord/dd9d2566d174.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-rosalux-afrique-nord/fb1b60dd6301.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-shanti/f9e72cd585c5.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-theatre-national/4086a8a841a6.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-theatre-national/adb10f76beb4.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-theatre-national/c6baa37908de.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-yosr-ben-ammar/0ed786d8e94d.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-yosr-ben-ammar/2a824c588454.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "assets/programmes/ig-yosr-ben-ammar/4a33daedb3bb.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-12T03:48:06"
+ },
+ "copie:https://tunis.events/og/event/30l2e3/fr.png": "assets/images/946673c6a880.png",
+ "copie:https://tunis.events/og/event/31v1d8/fr.png": "assets/images/b87fd03b9b45.png",
+ "copie:https://tunis.events/og/event/31vAz8/fr.png": "assets/images/dd54562c7a49.png",
+ "copie:https://tunis.events/og/event/31vRz8/fr.png": "assets/images/2bd04550e74a.png",
+ "copie:https://tunis.events/og/event/31vjP8/fr.png": "assets/images/fc689642d2e9.png",
+ "copie:https://tunis.events/og/event/37nj6m/fr.png": "assets/images/a0869f9b2077.png",
+ "copie:https://tunis.events/og/event/39Ej23/fr.png": "assets/images/21d25efdad9c.png",
+ "copie:https://tunis.events/og/event/3DRQ6k/fr.png": "assets/images/afcf02da94db.png",
+ "copie:https://tunis.events/og/event/3DRWbk/fr.png": "assets/images/7c3bc8565325.png",
+ "copie:https://tunis.events/og/event/3G2Prm/fr.png": "assets/images/887ac6a4aaca.png",
+ "copie:https://tunis.events/og/event/3G2d9m/fr.png": "assets/images/a811282fb527.png",
+ "copie:https://tunis.events/og/event/3PwZAm/fr.png": "assets/images/5787622e495e.png",
+ "copie:https://tunis.events/og/event/3aYz73/fr.png": "assets/images/c8e6262debdc.png",
+ "copie:https://tunis.events/og/event/3jQ5Ym/fr.png": "assets/images/8273289000cf.png",
+ "copie:https://tunis.events/og/event/3jQLem/fr.png": "assets/images/c4d39afd2325.png",
+ "copie:https://tunis.events/og/event/3jQzem/fr.png": "assets/images/33e5e95138ee.png",
+ "copie:https://tunis.events/og/event/3xO0Gm/fr.png": "assets/images/06476293207a.png",
+ "copie:https://tunis.events/og/event/3xO9qm/fr.png": "assets/images/0a9e36886e07.png",
+ "copie:https://tunis.events/og/event/3zVgw3/fr.png": "assets/images/732c90c4e170.png",
+ "copie:https://tunis.events/og/event/8B1Kg3/fr.png": "assets/images/c784fc229119.png",
+ "copie:https://tunis.events/og/event/8JQEa3/fr.png": "assets/images/712b2504049d.png",
+ "copie:https://tunis.events/og/event/8JQOQ3/fr.png": "assets/images/df8202808b44.png",
+ "copie:https://tunis.events/og/event/8JQOa3/fr.png": "assets/images/189adc1fbb43.png",
+ "copie:https://tunis.events/og/event/8JQRw3/fr.png": "assets/images/7d0b849e85a8.png",
+ "copie:https://tunis.events/og/event/8JQgP3/fr.png": "assets/images/ebc6a8d8a7a9.png",
+ "copie:https://tunis.events/og/event/8KQ6Xm/fr.png": "assets/images/e58480e59526.png",
+ "copie:https://tunis.events/og/event/8KQL0m/fr.png": "assets/images/b2ccfade2050.png",
+ "copie:https://tunis.events/og/event/8KQRGm/fr.png": "assets/images/420d193e2b0f.png",
+ "copie:https://tunis.events/og/event/8KQg0m/fr.png": "assets/images/2b90f5f83ee2.png",
+ "copie:https://tunis.events/og/event/8RPGWm/fr.png": "assets/images/26d2c2f5f164.png",
+ "copie:https://tunis.events/og/event/8RPLPm/fr.png": "assets/images/e5be9a98337b.png",
+ "copie:https://tunis.events/og/event/8RPgrm/fr.png": "assets/images/6ef714de682e.png",
+ "copie:https://tunis.events/og/event/8RPwWm/fr.png": "assets/images/d006abdb1170.png",
+ "copie:https://tunis.events/og/event/8pQMOk/fr.png": "assets/images/702e46bff585.png",
+ "copie:https://tunis.events/og/event/8yX2A3/fr.png": "assets/images/76de69267369.png",
+ "copie:https://tunis.events/og/event/8yXLv3/fr.png": "assets/images/d6e7278f2238.png",
+ "copie:https://tunis.events/og/event/k4bRJ3/fr.png": "assets/images/3aa88678c7c4.png",
+ "copie:https://tunis.events/og/event/k4bWJ3/fr.png": "assets/images/b7b44560c180.png",
+ "copie:https://tunis.events/og/event/kM6GKm/fr.png": "assets/images/3dab5fe7c669.png",
+ "copie:https://tunis.events/og/event/kM6P1m/fr.png": "assets/images/ac40ec661a25.png",
+ "copie:https://tunis.events/og/event/kM6jKm/fr.png": "assets/images/6a0ce6bb60ba.png",
+ "copie:https://tunis.events/og/event/kQnMNm/fr.png": "assets/images/b9b845b5e2eb.png",
+ "copie:https://tunis.events/og/event/kQnxqm/fr.png": "assets/images/b5cc373e5cdf.png",
+ "copie:https://tunis.events/og/event/kVy7Q8/fr.png": "assets/images/b68f16645aff.png",
+ "copie:https://tunis.events/og/event/kW1G53/fr.png": "assets/images/ba07abed00d7.png",
+ "copie:https://tunis.events/og/event/kW1zz3/fr.png": "assets/images/94ccd208c8bc.png",
+ "copie:https://tunis.events/og/event/kXEEzm/fr.png": "assets/images/438fe07c9e98.png",
+ "copie:https://tunis.events/og/event/kXEQam/fr.png": "assets/images/247c3668439e.png",
+ "copie:https://tunis.events/og/event/kXErBm/fr.png": "assets/images/2caff476a189.png",
+ "copie:https://tunis.events/og/event/kYG7j3/fr.png": "assets/images/d18665bfbbdc.png",
+ "copie:https://tunis.events/og/event/kgq4v3/fr.png": "assets/images/331c6d8f8933.png",
+ "copie:https://tunis.events/og/event/klvE43/fr.png": "assets/images/626ae0fd44b8.png",
+ "copie:https://tunis.events/og/event/klvVV3/fr.png": "assets/images/0be05384217e.png",
+ "copie:https://tunis.events/og/event/klvgE3/fr.png": "assets/images/f438a6405157.png",
+ "copie:https://tunis.events/og/event/krn9lk/fr.png": "assets/images/69a38f5f83ce.png",
+ "copie:https://tunis.events/og/event/krnVlk/fr.png": "assets/images/de52dd52634c.png",
+ "copie:https://tunis.events/og/event/mE2Ov3/fr.png": "assets/images/86836cb9615b.png",
+ "copie:https://tunis.events/og/event/mZrNZm/fr.png": "assets/images/5b6dfd16c55d.png",
+ "copie:https://tunis.events/og/event/mnMKZk/fr.png": "assets/images/5d804cb013b3.png",
+ "copie:https://tunis.events/og/event/mnMKyk/fr.png": "assets/images/aa58d5965a97.png",
+ "copie:https://tunis.events/og/event/mnMOgk/fr.png": "assets/images/027b0e107f90.png",
+ "copie:https://tunis.events/og/event/mnMayk/fr.png": "assets/images/8c04161e1636.png",
+ "copie:https://tunis.events/og/event/mnMzZk/fr.png": "assets/images/c9f24fc5db58.png",
+ "copie:https://tunis.events/og/event/moEQl8/fr.png": "assets/images/0cda4d0e69c5.png",
+ "copie:https://tunis.events/og/event/moERG8/fr.png": "assets/images/f3b68c2d2468.png",
+ "copie:https://tunis.events/og/event/mqEPKm/fr.png": "assets/images/9ad71a077781.png",
+ "copie:https://tunis.events/og/event/mqEv1m/fr.png": "assets/images/82d865d7d7e3.png",
+ "copie:https://tunis.events/og/event/mqEwBm/fr.png": "assets/images/89cd4e4414eb.png",
+ "copie:https://tunis.events/og/event/mwJGXk/fr.png": "assets/images/0d677d46ca73.png",
+ "copie:https://tunis.events/og/event/mwJM0k/fr.png": "assets/images/145b603f6647.png",
+ "copie:https://tunis.events/og/event/mwZ0bk/fr.png": "assets/images/044f5eea09fa.png",
+ "copie:https://tunis.events/og/event/mwZr2k/fr.png": "assets/images/d37cc99d966a.png",
+ "https://images.ra.co/2decd26a141bd4a18aa5f1b36f0eee15caadf020.png": {
+  "detail": "trop lourde pour être copiée",
+  "echecs": 0,
+  "etat": "ok",
+  "trop_lourde": true,
+  "verifiee": "2026-12-11T22:03:18"
+ },
+ "lien:https://tunis.events/events/30l2e3/connivences-211126-aina": "assets/images/946673c6a880.png",
+ "lien:https://tunis.events/events/31v1d8/last-chance-لص-شايح-cinema-le-palace": "assets/images/b87fd03b9b45.png",
+ "lien:https://tunis.events/events/31vAz8/sweaty-yoga-with-nicole-skarpness-sociale": "assets/images/dd54562c7a49.png",
+ "lien:https://tunis.events/events/31vRz8/christmas-market-workshop-kids-sketching-workshop-with-molka-brk-sociale": "assets/images/2bd04550e74a.png",
+ "lien:https://tunis.events/events/31vjP8/sold-out-tunis-is-a-frequency-by-tunis-nouveau-club-saint-georges-tunis-hotel": "assets/images/fc689642d2e9.png",
+ "lien:https://tunis.events/events/31vjP8/tunis-is-a-frequency-by-tunis-nouveau-club-saint-georges-tunis-hotel": "assets/images/fc689642d2e9.png",
+ "lien:https://tunis.events/events/37nj6m/pack-les-rencontres-theatrales-de-lartisto-lartisto-theatre-et-cinema": "assets/images/a0869f9b2077.png",
+ "lien:https://tunis.events/events/39Ej23/hadoota-cinema-le-colisee": "assets/images/21d25efdad9c.png",
+ "lien:https://tunis.events/events/3DRQ6k/hunger-games-lever-de-soleil-cinema-le-colisee": "assets/images/afcf02da94db.png",
+ "lien:https://tunis.events/events/3DRWbk/connivences-121226-aina": "assets/images/7c3bc8565325.png",
+ "lien:https://tunis.events/events/3G2Prm/listening-session-screening-live-performance-b7l9-art-centre": "assets/images/887ac6a4aaca.png",
+ "lien:https://tunis.events/events/3G2d9m/black-friday-sale-stretch-yoga-flow-ame-studio": "assets/images/a811282fb527.png",
+ "lien:https://tunis.events/events/3PwZAm/moon-magic-new-moon-in-sagittarius-two-hour-hatha-vinyasa-flow-with-sarah-farhat": "assets/images/5787622e495e.png",
+ "lien:https://tunis.events/events/3aYz73/christmas-market-workshop-tea-making-workshop-with-temps-the-sociale": "assets/images/c8e6262debdc.png",
+ "lien:https://tunis.events/events/3jQ5Ym/movie-night-la-belle-et-la-meute-sociale-sidi-bou-said": "assets/images/8273289000cf.png",
+ "lien:https://tunis.events/events/3jQLem/acro-yoga-christmas-ame-studio": "assets/images/c4d39afd2325.png",
+ "lien:https://tunis.events/events/3jQzem/fantasy-off-aina-aina": "assets/images/33e5e95138ee.png",
+ "lien:https://tunis.events/events/3xO0Gm/bakma-بكمة-cinema-le-colisee": "assets/images/06476293207a.png",
+ "lien:https://tunis.events/events/3xO9qm/billie-a-la-croisee-des-mondes-cinema-le-colisee": "assets/images/0a9e36886e07.png",
+ "lien:https://tunis.events/events/3zVgw3/sketchy-things-sangria-sketching-with-molkabrk-sociale": "assets/images/732c90c4e170.png",
+ "lien:https://tunis.events/events/8B1Kg3/taz-open-style-choreo-workshop-urban-dance-az": "assets/images/c784fc229119.png",
+ "lien:https://tunis.events/events/8JQEa3/mon-beau-perema-belle-fille-et-moi-cinema-le-colisee": "assets/images/712b2504049d.png",
+ "lien:https://tunis.events/events/8JQOQ3/convivial-couscous-zarda-with-couscous-apero-sociale": "assets/images/df8202808b44.png",
+ "lien:https://tunis.events/events/8JQOa3/onssouen-lartisto-theatre-et-cinema": "assets/images/189adc1fbb43.png",
+ "lien:https://tunis.events/events/8JQRw3/last-chance-لص-شايح-cinema-le-colisee": "assets/images/7d0b849e85a8.png",
+ "lien:https://tunis.events/events/8JQgP3/colors-indoor-a-coloring-session-by-pinaya-lecurie-private-cultural-club": "assets/images/ebc6a8d8a7a9.png",
+ "lien:https://tunis.events/events/8KQ6Xm/jupiter-cinema-le-colisee": "assets/images/e58480e59526.png",
+ "lien:https://tunis.events/events/8KQL0m/tes-message-ds": "assets/images/b2ccfade2050.png",
+ "lien:https://tunis.events/events/8KQRGm/yoga-for-busy-minds-with-judit-yoga_in_sidibousaid-sociale-sidi-bou-said": "assets/images/420d193e2b0f.png",
+ "lien:https://tunis.events/events/8KQg0m/saga-aina-aina": "assets/images/2b90f5f83ee2.png",
+ "lien:https://tunis.events/events/8RPGWm/vision-board-workshop-nour-creative-studio": "assets/images/26d2c2f5f164.png",
+ "lien:https://tunis.events/events/8RPLPm/je-mappelle-clara-cinema-le-colisee": "assets/images/e5be9a98337b.png",
+ "lien:https://tunis.events/events/8RPgrm/weekend-ويكاند-cinema-le-palace": "assets/images/6ef714de682e.png",
+ "lien:https://tunis.events/events/8RPwWm/دار-العرس-cinema-le-colisee": "assets/images/d006abdb1170.png",
+ "lien:https://tunis.events/events/8pQMOk/kpop-universe-edition-7-utica-union-tun-the-ind-trade-art": "assets/images/702e46bff585.png",
+ "lien:https://tunis.events/events/8yX2A3/christmas-market-workshop-make-your-own-lip-gloss-with-alde-sociale": "assets/images/76de69267369.png",
+ "lien:https://tunis.events/events/8yXLv3/la-rue-lartisto-theatre-et-cinema": "assets/images/d6e7278f2238.png",
+ "lien:https://tunis.events/events/k4bRJ3/christmas-market-sociale": "assets/images/3aa88678c7c4.png",
+ "lien:https://tunis.events/events/k4bWJ3/a-coeur-ouvert-lartisto-theatre-et-cinema": "assets/images/b7b44560c180.png",
+ "lien:https://tunis.events/events/kM6GKm/saga-litalien-day-event-restaurant-litalien": "assets/images/3dab5fe7c669.png",
+ "lien:https://tunis.events/events/kM6P1m/mounassabat-bouabena-el-mazar-rue-de-marseille": "assets/images/ac40ec661a25.png",
+ "lien:https://tunis.events/events/kM6jKm/tri-city-pres-hearthug-aina": "assets/images/6a0ce6bb60ba.png",
+ "lien:https://tunis.events/events/kQnMNm/chichbich-au-sous-sol-12-decembre-la-verriere-le-sous-sol-cafe-resto": "assets/images/b9b845b5e2eb.png",
+ "lien:https://tunis.events/events/kQnxqm/dar-el-3ers-دار-العرس-cinema-le-colisee": "assets/images/b5cc373e5cdf.png",
+ "lien:https://tunis.events/events/kVy7Q8/labes-selim-ben-safia-salle-des-jeunes-createurs-cite-de-la-culture": "assets/images/b68f16645aff.png",
+ "lien:https://tunis.events/events/kW1G53/yoga-for-busy-minds-with-judit-yoga_in_sidibousaid-sociale-sidi-bou-said": "assets/images/ba07abed00d7.png",
+ "lien:https://tunis.events/events/kW1zz3/je-mappelle-clara-cinema-le-palace": "assets/images/94ccd208c8bc.png",
+ "lien:https://tunis.events/events/kXEEzm/dar-el-3ers-دار-العرس-cinema-le-palace": "assets/images/438fe07c9e98.png",
+ "lien:https://tunis.events/events/kXEQam/chichbich-au-sous-sol-28-novembre-la-verriere-le-sous-sol-cafe-resto": "assets/images/247c3668439e.png",
+ "lien:https://tunis.events/events/kXErBm/power-yoga-with-nicole-skarpness-nskarp-sociale": "assets/images/2caff476a189.png",
+ "lien:https://tunis.events/events/kYG7j3/the-last-shot-espace-lartisto": "assets/images/d18665bfbbdc.png",
+ "lien:https://tunis.events/events/kgq4v3/chichbich-au-sous-sol-5-decembre-la-verriere-le-sous-sol-cafe-resto": "assets/images/331c6d8f8933.png",
+ "lien:https://tunis.events/events/klvE43/fabrika-at-aina-tunis-aina": "assets/images/626ae0fd44b8.png",
+ "lien:https://tunis.events/events/klvVV3/christmas-urban-dance-boumhel-urban-dance-boumhel": "assets/images/0be05384217e.png",
+ "lien:https://tunis.events/events/klvgE3/hyperculte-b7l9-art-centre": "assets/images/f438a6405157.png",
+ "lien:https://tunis.events/events/krn9lk/sweaty-yoga-with-nicole-skarpness-sociale": "assets/images/69a38f5f83ce.png",
+ "lien:https://tunis.events/events/krnVlk/open-screening-home-alone-sociale-sidi-bou-said": "assets/images/de52dd52634c.png",
+ "lien:https://tunis.events/events/mE2Ov3/chichbich-au-sous-sol-21-novembre-la-verriere-le-sous-sol-cafe-resto": "assets/images/86836cb9615b.png",
+ "lien:https://tunis.events/events/mZrNZm/leffet-papillon-lartisto-theatre-et-cinema": "assets/images/5b6dfd16c55d.png",
+ "lien:https://tunis.events/events/mnMKZk/sweaty-yoga-with-nicole-skarpness-sociale": "assets/images/5d804cb013b3.png",
+ "lien:https://tunis.events/events/mnMKyk/thursday-2611-le-28-lafayette": "assets/images/aa58d5965a97.png",
+ "lien:https://tunis.events/events/mnMOgk/zyoland-grafiflow-v7jh6j7": "assets/images/027b0e107f90.png",
+ "lien:https://tunis.events/events/mnMayk/soundcheck-aina": "assets/images/8c04161e1636.png",
+ "lien:https://tunis.events/events/mnMzZk/sahbek-rajel-3-cinema-le-colisee": "assets/images/c9f24fc5db58.png",
+ "lien:https://tunis.events/events/moEQl8/weekend-ويكاند-cinema-le-colisee": "assets/images/0cda4d0e69c5.png",
+ "lien:https://tunis.events/events/moERG8/la-tavola-di-casa-diner-de-noel-el-koury-events": "assets/images/f3b68c2d2468.png",
+ "lien:https://tunis.events/events/mqEPKm/saturday-2811-le-28-lafayette": "assets/images/9ad71a077781.png",
+ "lien:https://tunis.events/events/mqEv1m/food-for-thought-the-many-lives-of-the-chicken-by-mehdy-elloumi-mouhit-space": "assets/images/82d865d7d7e3.png",
+ "lien:https://tunis.events/events/mqEwBm/bakma-cinema-le-palace": "assets/images/89cd4e4414eb.png",
+ "lien:https://tunis.events/events/mwJGXk/sahbek-rajel-3-cinema-le-palace": "assets/images/0d677d46ca73.png",
+ "lien:https://tunis.events/events/mwJM0k/under-the-full-moon-supermoon-in-gemini-two-hour-hatha-vinyasa-flow-with-sarah-f": "assets/images/145b603f6647.png",
+ "lien:https://tunis.events/events/mwZ0bk/nomad-man-nov-27-dec-1-tiniri-camp": "assets/images/044f5eea09fa.png",
+ "lien:https://tunis.events/events/mwZr2k/apeesft-la-fete-de-noel-de-lecole-paul-verlaine-school-paul-verlaine": "assets/images/d37cc99d966a.png"
+}

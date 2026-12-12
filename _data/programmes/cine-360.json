@@ -1,0 +1,38 @@
+{
+  "id": "cine-360",
+  "nom": "Ciné 350",
+  "url": "https://www.facebook.com/sallecine350",
+  "mis_a_jour": "2026-12-11",
+  "publications": [
+    {
+      "lien": "https://www.facebook.com/100057029246724/posts/1697827475461544",
+      "date": "2026-12-07",
+      "texte": "أوقات عرض الفيلم الكوميدي \"صاحبك راجل 3 \" للمخرج قيس شقير بقاعة Ciné 350 🍿🎞️",
+      "images": [
+        "assets/programmes/cine-360/7b06f3467a7a.jpg"
+      ],
+      "ocr_facebook": "May be an image of text",
+      "ocr": "net 59\n350\nPROGRAMME\n‏أسعار التذاكر 7 دينارات‎\n20 0\nForo] |\n|\n5 ‏رادل‎ dle\n= هم\nSite | Sus) cists Side . |. ‏صاحيك ,أجل ة‎\n70 028 405 ="
+    },
+    {
+      "lien": "https://www.facebook.com/100057029246724/posts/1690952009482424",
+      "date": "2026-12-01",
+      "texte": "برنامج الأسبوع 🎞️🍿أحدث الأفلام التونسية والعربية بقاعة Ciné 350",
+      "images": [
+        "assets/programmes/cine-360/118e55283ca7.jpg"
+      ],
+      "ocr_facebook": "May be an image of text",
+      "ocr": "6 ine an\nA\n+ PROGRAMME\naus ayn galley in 7 fal\nMERCREDI 02 DÉCEMBRE euDI 03 DÉCEMBRE\n70 028 405"
+    },
+    {
+      "lien": "https://www.facebook.com/100057029246724/posts/1682368610340764",
+      "date": "2026-11-23",
+      "texte": "برنامج الأسبوع بقاعة Ciné 350 🎞️🍿",
+      "images": [
+        "assets/programmes/cine-360/711e7a7193f2.jpg"
+      ],
+      "ocr_facebook": "May be a graphic of television and text",
+      "ocr": "PROGRAMME\nlis aachin 89a hi 7 fad\nMARDI 24 NOVEMBRE MERCREDI 25 NOVEMBRE JEUDI 26 NOVEMBRE\n3\n70 028 405"
+    }
+  ]
+}

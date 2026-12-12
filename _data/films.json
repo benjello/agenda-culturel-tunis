@@ -1,0 +1,1014 @@
+[
+ {
+  "titre": "Sahbek Rajel 3 / صاحبك راجل 3",
+  "id": "sahbek-rajel-3-3",
+  "image": "assets/images/0be28d505775.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "jours": [
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "salles": [
+   {
+    "nom": "Cinéma Le Palace",
+    "adresse": "1001, Tunis République، 54 Ave Habib Bourguiba, Tunis 1001, Tunis",
+    "lien": "https://tunis.events/events/mwJGXk/sahbek-rajel-3-cinema-le-palace",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "10:00",
+       "12:30",
+       "15:00",
+       "17:30",
+       "20:00",
+       "22:30"
+      ]
+     },
+     {
+      "jour": "2026-12-13",
+      "heures": [
+       "10:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "21:30"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/sahbek-rajel-3-%D8%B5%D8%A7%D8%AD%D8%A8%D9%83-%D8%B1%D8%A7%D8%AC%D9%84-3",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "10:05",
+       "10:45",
+       "11:00",
+       "11:45",
+       "12:15",
+       "13:00",
+       "13:30",
+       "14:30",
+       "15:00",
+       "15:45",
+       "16:15",
+       "17:15",
+       "17:45",
+       "18:30",
+       "19:00",
+       "19:35",
+       "20:00",
+       "20:30",
+       "21:15",
+       "21:45",
+       "22:15",
+       "22:45",
+       "23:15"
+      ]
+     },
+     {
+      "jour": "2026-12-13",
+      "heures": [
+       "10:15",
+       "10:40"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/sahbek-rajel-3-%D8%B5%D8%A7%D8%AD%D8%A8%D9%83-%D8%B1%D8%A7%D8%AC%D9%84-3",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "00:15",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:40",
+       "11:00",
+       "11:45",
+       "12:15",
+       "12:45",
+       "13:25",
+       "13:50",
+       "14:30",
+       "15:00",
+       "15:30",
+       "16:15",
+       "16:40",
+       "17:15",
+       "17:45",
+       "18:15",
+       "19:00",
+       "19:30",
+       "20:00",
+       "20:30",
+       "21:00",
+       "21:30",
+       "21:45",
+       "22:20",
+       "22:25",
+       "22:45",
+       "23:15",
+       "23:45"
+      ]
+     },
+     {
+      "jour": "2026-12-13",
+      "heures": [
+       "00:15",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:40",
+       "11:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2026-12-12-sahbek-rajel-3.md",
+   "_events/auto/tunis-events-cinema/2026-12-11-sahbek-rajel-3-3-pathe-tunis-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-11-sahbek-rajel-3-3.md",
+   "_events/auto/tunis-events-cinema/2026-12-12-sahbek-rajel-3.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "مهدي وعزوز لازال شرطيين وصديقين لا يفترقان، ومعهما تيتو وبخانو، يخوض الأربعة هذه المرة سلسلة من المغامرات الكوميدية والمواقف غير المتوقعة.\nإخراج قيس شقير\nسيناريو وحوار زين العابدين المستوري – أحمد الصيد و قيس شقير\nبمشاركة أبرز نجوم التمثيل والكوميديا في تونس والعالم العربي!",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Billie à la croisée des mondes",
+  "id": "billie-a-la-croisee-des-mondes",
+  "image": "assets/images/1c5de279d5a4.webp",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "jours": [
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "salles": [
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "14:30"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/billie-a-la-croisee-des-mondes",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "14:50"
+      ]
+     },
+     {
+      "jour": "2026-12-13",
+      "heures": [
+       "10:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/billie-a-la-croisee-des-mondes",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "11:15",
+       "14:25"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2026-12-12-billie-a-la-croisee-des-mondes.md",
+   "_events/auto/tunis-events-cinema/2026-12-12-billie-a-la-croisee-des-mondes-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-12-billie-a-la-croisee-des-mondes.md"
+  ],
+  "jeune": false,
+  "presse": []
+ },
+ {
+  "titre": "Le Chat chapeauté",
+  "id": "le-chat-chapeaute",
+  "image": "assets/images/4d3206566589.avif",
+  "imdb": "tt2321555",
+  "duree": null,
+  "genres": [
+   "Fantastique",
+   "Familial",
+   "Comédie"
+  ],
+  "jours": [
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "salles": [
+   {
+    "nom": "Institut français de Tunis",
+    "adresse": "20-22, avenue de Paris",
+    "lien": "https://www.institutfrancais-tunisie.com/details-agenda/?eventId=6576",
+    "source": "ift-pdf",
+    "source_nom": "Institut français de Tunisie (programme PDF)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "15:30"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/le-chat-chapeaute",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "13:45"
+      ]
+     },
+     {
+      "jour": "2026-12-13",
+      "heures": [
+       "10:15"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/le-chat-chapeaute",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "11:00",
+       "13:30",
+       "16:40"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/ift-pdf/2026-12-12-le-chat-chapeaute.md",
+   "_events/auto/tunis-events-cinema/2026-12-12-le-chat-chapeaute-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-12-le-chat-chapeaute.md"
+  ],
+  "wikidata": "Q122932991",
+  "letterboxd": "the-cat-in-the-hat-2026",
+  "age": "",
+  "tunisien": false,
+  "jeune": true,
+  "presse": [],
+  "synopsis": "Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1117898"
+ },
+ {
+  "titre": "WHAT ELSE ? / فانا محط بش تتحط ؟",
+  "id": "what-else",
+  "image": "assets/images/a3ac0da70c56.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "jours": [
+   "2026-12-12"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Rte de La Goulette, Site archéologique de Carthage, Carthage",
+    "lien": "https://tunis.events/events/3xOGGm/what-else-cinemadart",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "16:30"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/what-else-%D9%81%D8%A7%D9%86%D8%A7-%D9%85%D8%AD%D8%B7-%D8%A8%D8%B4-%D8%AA%D8%AA%D8%AD%D8%B7",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "23:15"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/what-else-%D9%81%D8%A7%D9%86%D8%A7-%D9%85%D8%AD%D8%B7-%D8%A8%D8%B4-%D8%AA%D8%AA%D8%AD%D8%B7",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "19:45",
+       "23:45"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-11-what-else.md",
+   "_events/auto/tunis-events-cinema/2026-12-12-what-else-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-12-what-else.md"
+  ],
+  "tunisien": true,
+  "jeune": false,
+  "presse": []
+ },
+ {
+  "titre": "Astérix - Le Royaume de Nubie",
+  "id": "asterix-le-royaume-de-nubie",
+  "image": "assets/images/aec66595d2ef.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "jours": [
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/asterix-le-royaume-de-nubie",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "10:15",
+       "12:50",
+       "16:05"
+      ]
+     },
+     {
+      "jour": "2026-12-13",
+      "heures": [
+       "10:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/asterix-le-royaume-de-nubie",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "15:45",
+       "17:45"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-12-asterix-le-royaume-de-nubie-pathe-tunis-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-12-asterix-le-royaume-de-nubie.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1084728"
+ },
+ {
+  "titre": "HADOOTA / حدوتة",
+  "id": "hadoota",
+  "image": "assets/images/8e783c2c3351.jpg",
+  "imdb": "tt43638234",
+  "duree": null,
+  "genres": [],
+  "jours": [
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/hadoota-%D8%AD%D8%AF%D9%88%D8%AA%D8%A9",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "10:30",
+       "17:05",
+       "20:45"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/hadoota-%D8%AD%D8%AF%D9%88%D8%AA%D8%A9",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "00:25",
+       "16:00",
+       "19:00",
+       "21:15"
+      ]
+     },
+     {
+      "jour": "2026-12-13",
+      "heures": [
+       "00:25"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-12-hadoota-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-12-hadoota.md"
+  ],
+  "wikidata": "Q142191539",
+  "letterboxd": "hadoota",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "HADOOTA / حدوتة au cinéma : 2 séances cette semaine à Pathé Tunis City. Prochaine séance mar. 17 nov. à 15:20.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Wildwood - La prophétie de la forêt",
+  "id": "wildwood-la-prophetie-de-la-foret",
+  "image": "assets/images/ff447d42d9fe.jpg",
+  "imdb": "tt2056785",
+  "duree": null,
+  "genres": [
+   "Aventure",
+   "Fantastique"
+  ],
+  "jours": [
+   "2026-12-12"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/wildwood-la-prophetie-de-la-foret",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "18:05"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/wildwood-la-prophetie-de-la-foret",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "18:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-12-wildwood-la-prophetie-de-la-foret-pathe-tunis-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-12-wildwood-la-prophetie-de-la-foret.md"
+  ],
+  "wikidata": "Q123058740",
+  "letterboxd": "wildwood-1",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/791523"
+ },
+ {
+  "titre": "Changer l'eau des fleurs",
+  "id": "changer-l-eau-des-fleurs",
+  "image": "assets/images/010bef54b1c7.avif",
+  "imdb": "tt29122074",
+  "duree": null,
+  "genres": [
+   "Drame"
+  ],
+  "jours": [
+   "2026-12-12"
+  ],
+  "salles": [
+   {
+    "nom": "Institut français de Tunis",
+    "adresse": "20-22, avenue de Paris",
+    "lien": "https://www.institutfrancais-tunisie.com/details-agenda/?eventId=6577",
+    "source": "ift-pdf",
+    "source_nom": "Institut français de Tunisie (programme PDF)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "18:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/ift-pdf/2026-12-12-changer-l-eau-des-fleurs.md"
+  ],
+  "wikidata": "Q134499778",
+  "letterboxd": "violette-1",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1421967"
+ },
+ {
+  "titre": "Dar El 3ers - دار العرس",
+  "id": "dar-el-3ers",
+  "image": "assets/images/10bf0b409865.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "jours": [
+   "2026-12-12"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/dar-el-3ers-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%B3",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "13:15"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-12-dar-el-3ers.md"
+  ],
+  "tunisien": true,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Dar El 3ers - دار العرس au cinéma : 38 séances cette semaine à Le Palace, Pathé Mall of Sousse, Pathé Azur City, Pathé Tunis City, Le Colisée et L'Agora Marsa. Prochaine séance lun. 2 nov. à 10:00. .",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "De la Comédie-Française",
+  "id": "de-la-comedie-francaise",
+  "image": "assets/images/6f07fdcae49d.avif",
+  "imdb": "tt37846373",
+  "duree": null,
+  "genres": [
+   "Comédie"
+  ],
+  "jours": [
+   "2026-12-16"
+  ],
+  "salles": [
+   {
+    "nom": "Institut français de Sousse",
+    "adresse": "Institut français de Sousse 15 rue Hamed Ghazali",
+    "lien": "https://www.institutfrancais-tunisie.com/details-agenda/?eventId=6561",
+    "source": "ift-pdf",
+    "source_nom": "Institut français de Tunisie (programme PDF)",
+    "jours": [
+     "2026-12-16"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-16",
+      "heures": [
+       "18:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/ift-pdf/2026-12-16-de-la-comedie-francaise.md"
+  ],
+  "wikidata": "Q138748970",
+  "letterboxd": "de-la-comedie-francaise",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Dans 3 heures, Nina dévoile sa première mise en scène à la Comédie-Française. Mais dans l’agitation des dernières répétitions, rien ne se passe comme prévu : retards, coups de stress, problèmes techniques et problèmes d’égo secouent la troupe. Pourtant, Nina n’a pas d’autre choix que d’aller jusqu’au bout car s’il y a bien une règle d’or à la Comédie-Française, c’est qu’on n’annule pas.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1496491"
+ },
+ {
+  "titre": "La fille dans les nuages",
+  "id": "la-fille-dans-les-nuages",
+  "image": "assets/images/6eee6cb7bf40.jpg",
+  "imdb": "tt20259240",
+  "duree": null,
+  "genres": [],
+  "jours": [
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/la-fille-dans-les-nuages",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "10:10"
+      ]
+     },
+     {
+      "jour": "2026-12-13",
+      "heures": [
+       "10:10"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-12-la-fille-dans-les-nuages.md"
+  ],
+  "wikidata": "Q140481035",
+  "letterboxd": "the-girl-in-the-clouds",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Une plume magique qui rend réel tout ce qu’elle écrit vient bouleverser la vie de Providence, 11 ans, et de son cochon d’Inde Airbag. Dotés de cet immense pouvoir, ils s’envolent pour un incroyable voyage...",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1151265"
+ },
+ {
+  "titre": "L’Alhambra accueille les Journées Cinématographiques de Carthage !",
+  "id": "lalhambra-accueille-les-journees-cinematographiques-de-carthage",
+  "image": "",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "jours": [
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Cinéma Alhambra Zéphyr",
+    "adresse": "",
+    "lien": "https://www.facebook.com/100064660932929/posts/1622123006619715",
+    "source": "cine-alhambra",
+    "source_nom": "Alhambra Zéphyr (La Marsa)",
+    "jours": [
+     "2026-12-12",
+     "2026-12-13",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-19"
+    ],
+    "heures": []
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-alhambra/2026-12-12-lalhambra-accueille-les-journees-cinematographiques-de-carth.md"
+  ],
+  "jeune": false,
+  "presse": []
+ },
+ {
+  "titre": "Rue Málaga",
+  "id": "rue-malaga",
+  "image": "assets/images/4c49a95d3dcd.jpg",
+  "imdb": "tt32429174",
+  "duree": null,
+  "genres": [],
+  "jours": [
+   "2026-12-12"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Rte de La Goulette, Site archéologique de Carthage, Carthage",
+    "lien": "https://tunis.events/events/mZr0Om/rue-malaga-cinemadart",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "21:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-12-rue-malaga.md"
+  ],
+  "wikidata": "Q135438796",
+  "letterboxd": "calle-malaga",
+  "age": "Tous publics",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Rue Málaga est un film dramatique multinational réalisé par Maryam Touzani et sorti en 2025. Il s'agit d'une coproduction hispanophone entre le Maroc, la France, l'Espagne, l'Allemagne et la Belgique.",
+  "synopsis_source": "Wikipédia",
+  "synopsis_url": "https://fr.wikipedia.org/wiki/Rue_M%C3%A1laga"
+ },
+ {
+  "titre": "Un monde fragile et merveilleux",
+  "id": "un-monde-fragile-et-merveilleux",
+  "image": "assets/images/90df52b196d1.jpg",
+  "imdb": "tt32622406",
+  "duree": null,
+  "genres": [],
+  "jours": [
+   "2026-12-12"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Rte de La Goulette, Site archéologique de Carthage, Carthage",
+    "lien": "https://tunis.events/events/mnMEyk/un-monde-fragile-et-merveilleux-cinemadart",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "19:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-12-un-monde-fragile-et-merveilleux.md"
+  ],
+  "wikidata": "Q136379364",
+  "letterboxd": "a-sad-and-beautiful-world",
+  "age": "Tous publics",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [
+   {
+    "titre": "Tunis | Projection du film « Un monde fragile et merveilleux » à l’IFT (Bande-annonce)",
+    "lien": "https://kapitalis.com/tunisie/2026/11/28/tunis-projection-du-film-un-monde-fragile-et-merveilleux-a-lift-bande-annonce/",
+    "source_nom": "Kapitalis (culture)",
+    "date": "2026-11-28"
+   },
+   {
+    "titre": "‘‘Un monde fragile et merveilleux’’ de Cyril Aris sort en salles à Tunis",
+    "lien": "https://kapitalis.com/tunisie/2026/11/10/un-monde-fragile-et-merveilleux-de-cyril-aris-sort-en-salles-a-tunis/",
+    "source_nom": "Kapitalis (culture)",
+    "date": "2026-11-10"
+   }
+  ],
+  "synopsis": "Un monde fragile et merveilleux est une comédie dramatique et romantique réalisée par Cyril Aris et sortie en 2025.",
+  "synopsis_source": "Wikipédia",
+  "synopsis_url": "https://fr.wikipedia.org/wiki/Un_monde_fragile_et_merveilleux"
+ },
+ {
+  "titre": "Violent Night 2",
+  "id": "violent-night-2",
+  "image": "assets/images/f9371cde729e.jpg",
+  "imdb": "tt32432428",
+  "duree": null,
+  "genres": [
+   "Comédie"
+  ],
+  "jours": [
+   "2026-12-12"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/violent-night-2",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-12"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-12",
+      "heures": [
+       "12:05"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-12-violent-night-2.md"
+  ],
+  "wikidata": "Q136108814",
+  "letterboxd": "violent-night-2",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un Père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1078446"
+ }
+]

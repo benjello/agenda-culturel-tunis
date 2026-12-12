@@ -1,0 +1,40 @@
+{
+  "id": "cine-madart",
+  "nom": "CinéMadart (Carthage)",
+  "url": "https://www.facebook.com/CineMadart",
+  "mis_a_jour": "2026-12-09",
+  "publications": [
+    {
+      "lien": "https://www.facebook.com/100078051604776/posts/1205155078762868",
+      "date": "2026-12-09",
+      "texte": "☀️البرنامج\nMenu de la semaine \n.\n.\n.\n🔴Spectacle الهاربات: sold out \n⏳Dernières séances de Rue Malaga - زنقة مالڨة et Un Monde fragile et merveilleux - نجوم الأمل\n\n🎟️ www.cinemadart.net",
+      "images": [
+        "assets/programmes/cine-madart/40e88424ba7c.jpg",
+        "assets/programmes/cine-madart/d373f8777261.jpg"
+      ],
+      "ocr_facebook": "May be an image of text\n\nMay be an illustration of text",
+      "ocr": "eeeoe® | Patrimoine\nوبات\n\n| PROGRAMME DE LA SEMAINE dl\n١ 09/12 au 14/12/2026 af Geen) À"
+    },
+    {
+      "lien": "https://www.facebook.com/100078051604776/posts/1202807112330998",
+      "date": "2026-12-07",
+      "texte": "تساكر \"الهاربات\" وفات.\nتنجمو تقصّو للعروض المبرمجة في سينيمدار على cinemadart.net",
+      "images": [
+        "assets/programmes/cine-madart/c64aa5d9dac3.jpg"
+      ],
+      "ocr_facebook": "May be an image of ticket stub and text",
+      "ocr": "Texte, Scénographie & mise en scène"
+    },
+    {
+      "lien": "https://www.facebook.com/100078051604776/posts/1202356555709387",
+      "date": "2026-12-06",
+      "texte": "Tarif soirée : 10 dinars \nTarif étudiant-e gratuit \n\nConstellation : Restaurations, re-circulations /Exils comme lieux de lutte : Ya França !  - Projections, artist talk, presentation de livre, discussions \n\n17:00 · Projection et Artist talk : Chantal Partamian · CinéMadart, Carthage.\n🎞️Tekrar تكرار, Chantal Partamian, 2014, 3 min\n🎞️Sandjak, Chantal Partamian, 2021, 9 min, vostfr\n\n🎤Chantal Partamian, cinéma expérimental et archives : depuis une position diasporique et minoritaire, une pratique fragmentaire qui fait dialoguer images manquantes et images trouvées.\nConstellation : Exils comme lieux de lutte : Ya França ! - Projection, présentation de livre\n19:30 · Projection et présentation de livre · CinéMadart, Carthage.\n🎞️Hors-Titre, Wiame Haddad, 2021, 4 min, Super 8\n🎤Machines à dormir, lecture et présentation, 30 min\nAvec Wiame Haddad et Léa Morin\n\nConstellation : Exils comme lieux de lutte : Ya França ! - Projection, discussion\n\n20:30 · Projection et discussion · CinéMadart, Carthage.\n🎞️Straw Horse (WIP),  Collectif Tizintizwa, 2026, 21 min\n🎤Discussion avec Soumeya Ait Ahmed et Nadir Bouhmouch (Collectif Tizintizwa)",
+      "images": [
+        "assets/programmes/cine-madart/5b307797fe07.jpg",
+        "assets/programmes/cine-madart/26bb99f0bebe.jpg"
+      ],
+      "ocr_facebook": "May be an image of text\n\nMay be an image of text",
+      "ocr": "Lun 07 Déc\nLun 07 Déc\n19:00\n6\n\nCINÉMADART x INTILAK\nCONSTELLATIONS #2"
+    }
+  ]
+}
