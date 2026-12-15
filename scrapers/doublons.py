@@ -115,6 +115,16 @@ def _meme_expo(a: dict, b: dict) -> bool:
     return abs((fa - fb).days) <= 2
 
 
+def _groupes_manuels() -> list[list[dict]]:
+    """Groupes de `_data/doublons_manuels.yml` : des événements à fusionner malgré des titres différents."""
+    try:
+        from .commun import RACINE
+        brut = yaml.safe_load((RACINE / "_data" / "doublons_manuels.yml").read_text()) or {}
+    except (OSError, yaml.YAMLError):
+        return []
+    return [g for g in brut.get("groupes") or [] if isinstance(g, list)]
+
+
 def _alias() -> dict:
     try:
         from .commun import RACINE
@@ -197,6 +207,16 @@ def marquer(sources: list[dict], dossier: Path = DOSSIER_AUTO, articles: list[di
                 if _norm(ci.get("title")) == _norm(cj.get("title")) or proches(mi, mj, 0.8, 2) or \
                         (li and li == lj and proches(mi, mj, 0.5, 2)) or _meme_expo(ci, cj):
                     unir(i, j, True)
+    # 2 ter. doublons déclarés à la main (`_data/doublons_manuels.yml`)
+    for groupe in _groupes_manuels():
+        trouves = []
+        for ref in groupe:
+            for i, e in enumerate(evts):
+                if str(e[1]["date"])[:10] == str(ref.get("date")) and _norm(ref.get("titre", "")) in _norm(e[1].get("title", "")):
+                    trouves.append(i)
+                    break
+        for i in trouves[1:]:
+            unir(trouves[0], i, True)
     # 3. un article de presse dont la période recoupe celle d'un événement du même lieu
     def periode(c):
         debut = str(c["date"])[:10]

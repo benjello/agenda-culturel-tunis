@@ -1,0 +1,11 @@
+# Doublons que les règles automatiques de scrapers/doublons.py ne peuvent pas deviner.
+# Chaque groupe liste des événements qui n'en font qu'un : on garde le plus détaillé, les autres sont masqués.
+# Un événement se désigne par sa date (jour) et un morceau de son titre (sans accents ni majuscules).
+# N'ajouter ici qu'en dernier recours : préférer améliorer les règles.
+groupes:
+  # Même atelier, annoncé deux fois par la même publication Facebook (« ce samedi 12 décembre »)
+  - - {date: "2026-12-12", titre: "rendez-vous ce samedi 12 decembre a la mediatheque"}
+    - {date: "2026-12-19", titre: "rendez-vous ce samedi 12 decembre a la mediatheque"}
+  # Journée mondiale de la langue arabe à Sousse : titre « JMLA » (sigle) et titre en toutes lettres
+  - - {date: "2026-12-19", titre: "jmla 2026"}
+    - {date: "2026-12-19", titre: "journee internationale de la langue arabe"}

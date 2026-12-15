@@ -453,6 +453,21 @@ class Doublons(unittest.TestCase):
             self.assertEqual(sum("doublon: true" in t for t in textes), 2)
             self.assertFalse(any("autres_sources" in t for t in textes))
 
+    def test_doublons_manuels(self):
+        """Un groupe de `_data/doublons_manuels.yml` fusionne des titres que rien ne rapproche."""
+        from scrapers import doublons
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            (d / "s").mkdir()
+            for titre in ["Sigle XYZ", "Journée en toutes lettres", "Autre chose"]:
+                (d / "s" / f"{slug(titre)}.md").write_text(
+                    f'---\ntitle: "{titre}"\ndate: {FUTUR}-11-02 17:00\nvenue: "Ailleurs {titre}"\n'
+                    f'link: "https://s/{slug(titre)}"\nsource: "s"\nsource_name: "S"\nauto: true\n---\n')
+            groupes = [[{"date": f"{FUTUR}-11-02", "titre": "sigle xyz"}, {"date": f"{FUTUR}-11-02", "titre": "en toutes lettres"}]]
+            with mock.patch.object(doublons, "_groupes_manuels", return_value=groupes):
+                self.assertEqual(doublons.marquer([{"id": "s", "type": "lieu"}], d), 1)
+            self.assertNotIn("doublon", (d / "s" / "autre-chose.md").read_text())
+
     def test_lieu_a_preciser_ne_bloque_pas_le_rapprochement(self):
         """Même titre le même jour : « Lieu à préciser » est un lieu inconnu, pas un autre lieu."""
         from scrapers import doublons
