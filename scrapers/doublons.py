@@ -62,6 +62,8 @@ def _cle_lieu(lieu: str) -> str:
 
 _ARTICLES = re.compile(r"^(?:l|le|la|les|el|al|the) ")
 _VAGUE = re.compile(r"^(?:tunis|tunisie|en ligne|online|tba|tbd|a venir|lieu a preciser|lieu a definir)$|voir l.article|voir l.annonce|plusieurs")
+# Publication de programme sans événement précis (« Here's your weekly program around Tunis ») : masquée.
+_PROGRAMME_SANS_EVENEMENT = re.compile(r"\byour weekly program\b", re.I)
 _VIDES = {"les", "des", "une", "avec", "pour", "the", "and", "dans", "sur", "par", "aux", "est", "vous",
           "cinema", "concert", "spectacle", "soiree", "exposition", "rencontre", "atelier", "theatre", "with"}
 
@@ -211,6 +213,9 @@ def marquer(sources: list[dict], dossier: Path = DOSSIER_AUTO, articles: list[di
                     (proches(mots(ci.get("title", "")), mots(cj.get("title", "")), 0.5 if (li and lj) else 0.8, 2)
                      or (li and li == lj and _titre_dans_texte(*((cj, ei) if ci.get("source") in presse else (ci, ej))))):
                 unir(j, x)
+    for e in evts:
+        if e[0] is not None and _PROGRAMME_SANS_EVENEMENT.search(str(e[1].get("title", ""))):
+            e[1]["doublon"] = True
     groupes: dict[int, list] = {}
     for i, e in enumerate(evts):
         groupes.setdefault(racine(i), []).append(e)

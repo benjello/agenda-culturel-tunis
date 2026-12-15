@@ -410,8 +410,7 @@ _PAS_UN_EVENEMENT = re.compile(
     r"\b(?:ouvre|ouverture|ouverte|ferm[ée]e?s?|fermeture)\s+(?:exceptionnel|ses portes le|le dimanche|ce dimanche)|"
     r"horaires? d.ouverture|fermeture (?:exceptionnelle|annuelle)|\bappel [àa] (?:candidatures?|projets?|participation)|"
     r"\bcall for (?:applications|entries|artists|papers)|\brecrute\b|\brecrutement\b|offre d.emploi|"
-    r"inscriptions? (?:ouvertes|aux cours)|entr[ée]e gratuite (?:aux|dans les) (?:sites|mus[ée]es)|\bjoyeux anniversaire\b|\bbonne f[êe]te\b|\bAïd moubarak\b|"
-    r"\byour weekly program\b", re.I)
+    r"inscriptions? (?:ouvertes|aux cours)|entr[ée]e gratuite (?:aux|dans les) (?:sites|mus[ée]es)|\bjoyeux anniversaire\b|\bbonne f[êe]te\b|\bAïd moubarak\b", re.I)
 
 
 # « L'Institut est fier d'être partenaire de la 8e édition de la Biennale… » : c'est l'annonce d'un partenariat,
