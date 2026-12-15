@@ -11,6 +11,9 @@ Deux événements sont considérés comme le même :
   du 27 octobre au 27 novembre, article du 31) dans le même lieu, avec des titres proches ;
 - ou, quand une source ne donne pas de lieu précis (presse : « Tunisie, voir l'article »),
   le même jour avec des titres presque identiques (8 mots sur 10, 2 mots au moins).
+- ou, au sein d'une même source (plusieurs publications Instagram pour un même vernissage, une même
+  journée annoncée deux fois), le même jour avec des titres presque identiques, ou deux expositions
+  qui commencent le même jour et finissent à deux jours près (« Look for a while » : 6 publications).
 Les films ne sont pas concernés : ils sont regroupés par titre ailleurs (films.py). On garde celui de la source la plus proche du lieu (le site du
 lieu avant une billetterie, une billetterie avant un agrégateur) ; les autres sont
 marqués « doublon » et ne s'affichent pas, mais leur lien est ajouté à l'événement
@@ -21,6 +24,7 @@ Lancé automatiquement à la fin de « python3 -m scrapers ».
 """
 from __future__ import annotations
 
+import datetime as dt
 import re
 import unicodedata
 from pathlib import Path
@@ -96,6 +100,19 @@ def _titre_dans_texte(officiel: dict, article: tuple) -> bool:
     return titre in _norm(article[2])
 
 
+def _meme_expo(a: dict, b: dict) -> bool:
+    """Deux expositions d'une même source qui commencent le même jour et finissent à deux jours près."""
+    if a.get("category") != "expo" or b.get("category") != "expo" or not a.get("end_date") or not b.get("end_date"):
+        return False
+    if str(a["date"])[:10] != str(b["date"])[:10]:
+        return False
+    try:
+        fa, fb = (dt.date.fromisoformat(str(c["end_date"])[:10]) for c in (a, b))
+    except ValueError:
+        return False
+    return abs((fa - fb).days) <= 2
+
+
 def _alias() -> dict:
     try:
         from .commun import RACINE
@@ -139,8 +156,8 @@ def marquer(sources: list[dict], dossier: Path = DOSSIER_AUTO, articles: list[di
             i = parent[i]
         return i
 
-    def unir(i, j):
-        if evts[i][1].get("source") != evts[j][1].get("source"):
+    def unir(i, j, meme_source=False):
+        if meme_source or evts[i][1].get("source") != evts[j][1].get("source"):
             parent[racine(j)] = racine(i)
 
     premiers: dict[tuple, int] = {}
@@ -168,6 +185,16 @@ def marquer(sources: list[dict], dossier: Path = DOSSIER_AUTO, articles: list[di
                     unir(i, j)
                 elif (not li or not lj) and proches(mi, mj, 0.8, 2):
                     unir(i, j)
+    # 2 bis. une même source qui annonce deux fois la même chose (publications multiples d'un vernissage)
+    for jour in par_jour.values():
+        for x, (i, li, mi) in enumerate(jour):
+            for j, lj, mj in jour[x + 1:]:
+                ci, cj = evts[i][1], evts[j][1]
+                if ci.get("source") != cj.get("source") or ci.get("_manuel") or cj.get("_manuel"):
+                    continue
+                if _norm(ci.get("title")) == _norm(cj.get("title")) or proches(mi, mj, 0.8, 2) or \
+                        (li and li == lj and proches(mi, mj, 0.5, 2)) or _meme_expo(ci, cj):
+                    unir(i, j, True)
     # 3. un article de presse dont la période recoupe celle d'un événement du même lieu
     def periode(c):
         debut = str(c["date"])[:10]
@@ -192,9 +219,14 @@ def marquer(sources: list[dict], dossier: Path = DOSSIER_AUTO, articles: list[di
         # la source la plus proche du lieu, puis celle qui donne une heure et un lieu précis
         groupe.sort(key=lambda e: (not e[1].get("_manuel"), e[1].get("source") in presse, PRIORITE.get(types.get(e[1].get("source")), 3),
                                    str(e[1]["date"]).endswith("00:00") or len(str(e[1]["date"])) <= 10,
-                                   not _lieu_proche(e[1].get("venue", ""), alias), e[1].get("source", "")))
+                                   not _lieu_proche(e[1].get("venue", ""), alias), e[1].get("source", ""), -len(e[2]),
+                                   str(e[0] or "")))
         garde = groupe[0]
         autres = [e for e in groupe[1:] if e[1].get("source") != garde[1].get("source")]
+        for e in groupe[1:]:  # même source que l'événement gardé : simple doublon, sans lien « Aussi sur »
+            if e[1].get("source") == garde[1].get("source") and e[0] is not None:
+                e[1]["doublon"] = True
+                n += 1
         # Un article de presse en doublon d'un événement officiel : masqué, mais son lien est gardé
         # dans « presse » (section de la fiche). Entre deux articles, c'est un doublon ordinaire.
         en_presse = [e for e in autres if e[1].get("source") in presse] if garde[1].get("source") not in presse else []

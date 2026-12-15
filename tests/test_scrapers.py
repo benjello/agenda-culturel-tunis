@@ -435,6 +435,24 @@ class Doublons(unittest.TestCase):
             self.assertNotIn("doublon", (d / "autre" / "jazz-manouche-trio.md").read_text())
 
 
+    def test_meme_source_publications_multiples(self):
+        """Six publications Instagram du même vernissage : une seule fiche reste, sans « Aussi sur »."""
+        from scrapers import doublons
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            (d / "ig-galerie").mkdir()
+            for titre, fin in [("À la rencontre des artistes Amira M'timet", "2027-01-12"),
+                               ("Archivart vous convie à Look for a while", "2027-01-12"),
+                               ("Look for a while Vernissage samedi", "2027-01-11"),
+                               ("Autre expo", "2027-03-01")]:
+                (d / "ig-galerie" / f"{slug(titre)}.md").write_text(
+                    f'---\ntitle: "{titre}"\ndate: 2026-12-12\nend_date: "{fin}"\ncategory: "expo"\nvenue: "Galerie"\n'
+                    f'link: "https://x/{slug(titre)}"\nsource: "ig-galerie"\nsource_name: "Galerie"\nauto: true\n---\n')
+            self.assertEqual(doublons.marquer([{"id": "ig-galerie", "type": "lieu"}], d), 2)
+            textes = [f.read_text() for f in d.glob("*/*.md")]
+            self.assertEqual(sum("doublon: true" in t for t in textes), 2)
+            self.assertFalse(any("autres_sources" in t for t in textes))
+
     def test_lieu_a_preciser_ne_bloque_pas_le_rapprochement(self):
         """Même titre le même jour : « Lieu à préciser » est un lieu inconnu, pas un autre lieu."""
         from scrapers import doublons
