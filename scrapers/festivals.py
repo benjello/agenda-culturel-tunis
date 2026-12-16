@@ -106,7 +106,7 @@ def rattacher(festivals: list[dict], dossier=DOSSIER_AUTO, series: list[dict] | 
             continue
         ancien = (champs.get("festival"), champs.get("serie"))
         champs.pop("serie", None)
-        garde_festival = champs.get("source") == "festivals" or str(champs.get("source", "")).startswith("presse")
+        garde_festival = champs.get("source") == "festivals" or str(champs.get("source", "")).startswith(("presse", "jcc"))
         if not garde_festival:
             champs.pop("festival", None)
         debut_e = str(champs.get("date"))[:10]

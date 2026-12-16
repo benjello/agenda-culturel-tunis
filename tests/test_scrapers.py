@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 
 from scrapers import commun, ecriture
 from scrapers.commun import slug
-from scrapers.sources import billetterie_sktech, facebook, facebook_programmes, ical, tunis_events_cinema, jsonld, liste_fiches, lartrue, pathe, rss, teskerti
+from scrapers.sources import billetterie_sktech, facebook, facebook_programmes, ical, tunis_events_cinema, tunis_events_jcc, jsonld, liste_fiches, lartrue, pathe, rss, teskerti
 
 FIX = Path(__file__).parent / "fixtures"
 FUTUR = dt.date.today().year + 1
@@ -358,6 +358,22 @@ class TunisEventsCinema(unittest.TestCase):
         self.assertEqual(jours(madart), [f"{FUTUR}-11-01", f"{FUTUR}-11-02", f"{FUTUR}-11-03"])
         self.assertTrue(madart.film)
         self.assertEqual(madart.image, "https://api.tunis.events/storage/a.jpg")
+
+
+class TunisEventsJcc(unittest.TestCase):
+    def test_grille_des_seances(self):
+        html = (Path(__file__).parent / "fixtures" / "tunis-events-jcc-programme.html").read_text()
+        source = {"id": "jcc-programme", "nom": "JCC", "url": "https://tunis.events/en/jcc-2026/programme"}
+        with mock.patch.object(commun, "telecharger", return_value=html):
+            films = tunis_events_jcc.recuperer(source)
+        par = {(f.lieu, f.titre): f for f in films}
+        self.assertEqual(set(par), {("Salle Le 4ème Art", "Yunan"), ("Salle Tahar Chériaa", "Mort à vendre"), ("L'Agora", "Sama")})
+        yunan = par[("Salle Le 4ème Art", "Yunan")]
+        self.assertEqual([s.isoformat(timespec="minutes") for s in yunan.seances], ["2026-12-13T14:00", "2026-12-17T18:30"])
+        self.assertEqual(len(par[("L'Agora", "Sama")].seances), 1)  # « aujourd'hui » et grille : une seule séance
+        self.assertTrue(yunan.film)
+        self.assertEqual((yunan.festival, yunan.prix, yunan.adresse), ("jcc", "7 TND", "Tunis"))
+        self.assertEqual(yunan.lien, "https://tunis.events/en/events/ext_2/yunan-1312-salle-4eme-art")
 
 
 class Lecteurs(unittest.TestCase):
