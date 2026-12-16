@@ -167,6 +167,16 @@
   actif: true
   note: Films et jours de séance de plusieurs salles (Colisée, Palace, CinéMadart, Agora, Pathé).
 
+- id: jcc-programme
+  nom: Journées Cinématographiques de Carthage (programme des séances)
+  url: https://tunis.events/en/jcc-2026/programme
+  type: agenda
+  genre: festival
+  scraper: tunis_events_jcc
+  categorie: cinema
+  actif: true
+  note: Grille officielle des séances des JCC (37e édition, 13 au 19 décembre 2026), reprise par tunis.events ; un événement par film et par salle. Le jcc.tn officiel n'est pas lisible depuis GitHub.
+
 - id: monticket
   nom: MonTicket.tn
   url: https://monticket.tn/
