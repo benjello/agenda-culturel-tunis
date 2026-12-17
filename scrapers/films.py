@@ -100,6 +100,7 @@ def regrouper(dossier: Path = DOSSIER_AUTO) -> list[dict]:
             "titre": titre, "id": slug(titre) or titre,
             "image": premier("image") or "", "imdb": premier("imdb") or "",
             "duree": premier("duration"), "genres": premier("genres") or [],
+            "festival": premier("festival") or "",  # ex. « jcc » : badge et filtre sur la page
             "jours": sorted({j for s in salles_l for j in s["jours"]}),
             "salles": salles_l,
             # Les fiches des séances (page.path) : event.html y retrouve le film et sa presse.
