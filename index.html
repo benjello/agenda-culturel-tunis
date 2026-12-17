@@ -98,10 +98,12 @@ layout: default
     <button class="active" data-type="" data-t="films_tous">Tous les films</button>
     {%- assign tun = films_l | where: "tunisien", true -%}{% if tun.size > 0 %}<button data-type="tunisien" data-t="films_tunisiens">Films tunisiens</button>{% endif %}
     {%- assign jeunes = films_l | where: "jeune", true -%}{% if jeunes.size > 0 %}<button data-type="jeune" data-t="films_jeunes">Jeune public</button>{% endif %}
+    {%- assign fest_ids = films_l | map: "festival" | compact | uniq | sort -%}
+    {%- for fid in fest_ids %}{% if fid != "" %}{% assign fest = site.data.festivals | where: "id", fid | first %}{% if fest %}<button data-type="festival_{{ fid }}">🎪 {{ fest.nom_court | default: fest.nom }}</button>{% endif %}{% endif %}{% endfor %}
     {%- for g in genres_films %}<button data-type="g:{{ g | downcase }}">{{ g }}</button>{% endfor %}
   </div>
   {%- for f in films_l %}
-  <article class="film-fiche" data-jours="{{ f.jours | join: ' ' }}" data-types="{% if f.tunisien %}tunisien {% endif %}{% if f.jeune %}jeune {% endif %}{% for g in f.genres %}g:{{ g | downcase | replace: ' ', '_' }} {% endfor %}">
+  <article class="film-fiche" data-jours="{{ f.jours | join: ' ' }}" data-types="{% if f.festival and f.festival != "" %}festival_{{ f.festival }} {% endif %}{% if f.tunisien %}tunisien {% endif %}{% if f.jeune %}jeune {% endif %}{% for g in f.genres %}g:{{ g | downcase | replace: ' ', '_' }} {% endfor %}">
     {%- comment -%} Fiche du film : la dernière séance connue ; elle liste toutes les autres salles et dates (« Autres dates et autres lieux »). {%- endcomment -%}
     {%- assign dernier = f.fichiers | last -%}{%- assign fiche_ev = site.events | where: "path", dernier | first -%}
     {%- if f.image != "" %}{% if f.image contains "://" %}{% assign src = f.image %}{% else %}{% assign src = f.image | relative_url %}{% endif %}
@@ -111,6 +113,7 @@ layout: default
       <h3>{% if fiche_ev %}<a href="{{ fiche_ev.url | relative_url }}" class="film-titre">{{ f.titre }}</a>{% else %}{{ f.titre }}{% endif %}</h3>
       <p class="badges">
         {%- if f.age != "" and f.age %}<span class="badge age">{{ f.age }}</span>{% endif -%}
+        {%- if f.festival and f.festival != "" %}{% assign fest = site.data.festivals | where: "id", f.festival | first %}{% if fest %}<a class="badge festival" href="{{ '/festivals/' | relative_url }}#{{ fest.id }}" title="{{ fest.nom | escape }}">🎪 {{ fest.nom_court | default: fest.nom }}</a>{% endif %}{% endif -%}
         {%- if f.tunisien %}<span class="badge tunisien">Film tunisien</span>{% endif -%}
         {%- for g in f.genres %}<span class="badge">{{ g }}</span>{% endfor -%}
       </p>

@@ -666,6 +666,7 @@ class Films(unittest.TestCase):
             ecrit("b", "3.md", "Weekend", "Alhambra", [demain])
             ecrit("a", "4.md", "WEEKEND", "Le Palace", [demain])
             ecrit("a", "5.md", "Vieux film", "Le Palace", [hier])
+            (d / "a" / "4.md").write_text((d / "a" / "4.md").read_text().replace("film: true", 'film: true\nfestival: "jcc"'))
             fs = films.regrouper(d)
         self.assertEqual(len(fs), 2)
         lc = next(f for f in fs if "LAST" in f["titre"])
@@ -674,6 +675,8 @@ class Films(unittest.TestCase):
         self.assertEqual([s["nom"] for s in lc["salles"]], ["Alhambra", "Le Palace"])
         self.assertEqual(lc["salles"][0]["jours"], [demain])  # jour passé retiré
         self.assertEqual([Path(c).name for c in lc["fichiers"]], ["1.md", "2.md"])  # pour l'encadré presse
+        self.assertEqual(next(f for f in fs if f["titre"].lower() == "weekend")["festival"], "jcc")  # badge et filtre JCC
+        self.assertEqual(lc["festival"], "")
 
     def test_horaires_par_jour(self):
         from scrapers import films

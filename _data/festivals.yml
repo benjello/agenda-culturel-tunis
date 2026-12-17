@@ -20,6 +20,7 @@
 
 - id: jcc
   nom: Journées Cinématographiques de Carthage (JCC)
+  nom_court: JCC
   genre: cinema
   edition: "37e édition"
   debut: 2026-12-12
