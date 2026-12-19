@@ -1,0 +1,39 @@
+{
+  "id": "cine-madart",
+  "nom": "CinéMadart (Carthage)",
+  "url": "https://www.facebook.com/CineMadart",
+  "mis_a_jour": "2026-12-16",
+  "publications": [
+    {
+      "lien": "https://www.facebook.com/100078051604776/posts/1207745048503871",
+      "date": "2026-12-11",
+      "texte": "ALERTE DERNIÈRES SÉANCES !                         !!  اعلام للجميع: اخر عروض \n                                       Samedi 12/12/2026 السبت    \n                        16h00 WHAT ELSE  الس4 فانا محط باش نتحط \n                19h UN MONDE FRAGILE ET MERVEILLEUX  الس7 نجوم الأمل\n                                   21h RUE MALAGA الس9 زنقة مالقة",
+      "images": [
+        "assets/programmes/cine-madart/7b1866cb5bc6.jpg"
+      ],
+      "ocr_facebook": "Peut être une image de texte",
+      "ocr": "VO / 16h30\nAT\nUN MONDE FRAGILE\nET MERVEILLEUX\nVOSTFR / 19h\nVOSTER / 21h"
+    },
+    {
+      "lien": "https://www.facebook.com/100078051604776/posts/1205155078762868",
+      "date": "2026-12-09",
+      "texte": "☀️البرنامج\nMenu de la semaine \n.\n.\n.\n🔴Spectacle الهاربات: sold out \n⏳Dernières séances de Rue Malaga - زنقة مالڨة et Un Monde fragile et merveilleux - نجوم الأمل\n\n🎟️ www.cinemadart.net",
+      "images": [
+        "assets/programmes/cine-madart/40e88424ba7c.jpg",
+        "assets/programmes/cine-madart/d373f8777261.jpg"
+      ],
+      "ocr_facebook": "May be an image of text\n\nMay be an illustration of text",
+      "ocr": "eeeoe® | Patrimoine\nوبات\n\n| PROGRAMME DE LA SEMAINE dl\n١ 09/12 au 14/12/2026 af Geen) À"
+    },
+    {
+      "lien": "https://www.facebook.com/100078051604776/posts/1202807112330998",
+      "date": "2026-12-07",
+      "texte": "تساكر \"الهاربات\" وفات.\nتنجمو تقصّو للعروض المبرمجة في سينيمدار على cinemadart.net",
+      "images": [
+        "assets/programmes/cine-madart/c64aa5d9dac3.jpg"
+      ],
+      "ocr_facebook": "May be an image of ticket stub and text",
+      "ocr": "Texte, Scénographie & mise en scène"
+    }
+  ]
+}

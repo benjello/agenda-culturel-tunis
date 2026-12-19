@@ -1,0 +1,1979 @@
+[
+ {
+  "titre": "Avengers : Doomsday",
+  "id": "avengers-doomsday",
+  "image": "assets/images/14952677c864.jpg",
+  "imdb": "tt21357150",
+  "duree": null,
+  "genres": [
+   "Science-fiction",
+   "Action",
+   "Aventure"
+  ],
+  "festival": "",
+  "jours": [
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "salles": [
+   {
+    "nom": "Cinéma Le Palace",
+    "adresse": "1001, Tunis République، 54 Ave Habib Bourguiba, Tunis 1001, Tunis",
+    "lien": "https://tunis.events/events/mwJKXk/avengers-doomsday-cinema-le-palace",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "15:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2026-12-20",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "19:30"
+      ]
+     },
+     {
+      "jour": "2026-12-21",
+      "heures": [
+       "19:30"
+      ]
+     },
+     {
+      "jour": "2026-12-22",
+      "heures": [
+       "19:30"
+      ]
+     },
+     {
+      "jour": "2026-12-23",
+      "heures": [
+       "19:30"
+      ]
+     },
+     {
+      "jour": "2026-12-24",
+      "heures": [
+       "19:30"
+      ]
+     },
+     {
+      "jour": "2026-12-25",
+      "heures": [
+       "19:30"
+      ]
+     },
+     {
+      "jour": "2026-12-26",
+      "heures": [
+       "22:15"
+      ]
+     },
+     {
+      "jour": "2026-12-27",
+      "heures": [
+       "19:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/avengers-doomsday",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "14:00",
+       "14:45",
+       "16:40",
+       "20:00",
+       "22:00"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "14:00",
+       "14:45"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/avengers-doomsday",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "13:30",
+       "16:30",
+       "18:15",
+       "19:30",
+       "21:05",
+       "21:55",
+       "22:35"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "11:15",
+       "13:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2026-12-20-avengers-doomsday.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-avengers-doomsday-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-avengers-doomsday-pathe-tunis-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-avengers-doomsday.md"
+  ],
+  "wikidata": "Q113244839",
+  "letterboxd": "avengers-doomsday",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1003596"
+ },
+ {
+  "titre": "Sahbek Rajel 3 / صاحبك راجل 3",
+  "id": "sahbek-rajel-3-3",
+  "image": "assets/images/0be28d505775.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "salles": [
+   {
+    "nom": "Cinéma Le Palace",
+    "adresse": "1001, Tunis République، 54 Ave Habib Bourguiba, Tunis 1001, Tunis",
+    "lien": "https://tunis.events/events/mwJGXk/sahbek-rajel-3-cinema-le-palace",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "12:30",
+       "17:45",
+       "20:15",
+       "22:45"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "10:00",
+       "12:30",
+       "15:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2026-12-20",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "17:00",
+       "22:15"
+      ]
+     },
+     {
+      "jour": "2026-12-21",
+      "heures": [
+       "12:00",
+       "14:30",
+       "17:00",
+       "22:15"
+      ]
+     },
+     {
+      "jour": "2026-12-22",
+      "heures": [
+       "12:00",
+       "14:30",
+       "17:00",
+       "22:15"
+      ]
+     },
+     {
+      "jour": "2026-12-23",
+      "heures": [
+       "14:30",
+       "17:00",
+       "22:15"
+      ]
+     },
+     {
+      "jour": "2026-12-24",
+      "heures": [
+       "12:00",
+       "14:30",
+       "17:00",
+       "22:15"
+      ]
+     },
+     {
+      "jour": "2026-12-25",
+      "heures": [
+       "14:30",
+       "17:00",
+       "22:15"
+      ]
+     },
+     {
+      "jour": "2026-12-26",
+      "heures": [
+       "14:30",
+       "17:00"
+      ]
+     },
+     {
+      "jour": "2026-12-27",
+      "heures": [
+       "12:00",
+       "16:30",
+       "21:45"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/sahbek-rajel-3-%D8%B5%D8%A7%D8%AD%D8%A8%D9%83-%D8%B1%D8%A7%D8%AC%D9%84-3",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "11:45",
+       "12:15",
+       "13:00",
+       "13:55",
+       "14:30",
+       "15:00",
+       "15:45",
+       "17:15",
+       "17:50",
+       "18:30",
+       "19:10",
+       "19:45",
+       "20:40",
+       "21:15",
+       "22:30",
+       "23:00",
+       "23:25"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "09:30",
+       "10:15",
+       "11:10",
+       "11:45",
+       "12:15",
+       "13:00",
+       "13:55",
+       "14:30",
+       "15:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/sahbek-rajel-3-%D8%B5%D8%A7%D8%AD%D8%A8%D9%83-%D8%B1%D8%A7%D8%AC%D9%84-3",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "11:45",
+       "12:15",
+       "12:45",
+       "13:15",
+       "13:45",
+       "14:30",
+       "15:00",
+       "15:30",
+       "16:00",
+       "16:30",
+       "17:15",
+       "17:45",
+       "18:45",
+       "19:15",
+       "20:00",
+       "20:30",
+       "21:15",
+       "21:30",
+       "22:45",
+       "23:15"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "00:05",
+       "00:15",
+       "09:00",
+       "09:30",
+       "10:00",
+       "10:30",
+       "10:45",
+       "11:00",
+       "11:45",
+       "12:15",
+       "12:45",
+       "13:15",
+       "13:45",
+       "14:30",
+       "15:00",
+       "15:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2026-12-20-sahbek-rajel-3.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-sahbek-rajel-3-3-pathe-tunis-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-sahbek-rajel-3-3.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-sahbek-rajel-3.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "مهدي وعزوز لازال شرطيين وصديقين لا يفترقان، ومعهما تيتو وبخانو، يخوض الأربعة هذه المرة سلسلة من المغامرات الكوميدية والمواقف غير المتوقعة.\nإخراج قيس شقير\nسيناريو وحوار زين العابدين المستوري – أحمد الصيد و قيس شقير\nبمشاركة أبرز نجوم التمثيل والكوميديا في تونس والعالم العربي!",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Billie à la croisée des mondes",
+  "id": "billie-a-la-croisee-des-mondes",
+  "image": "assets/images/1c5de279d5a4.webp",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-23",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "salles": [
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2026-12-20",
+     "2026-12-23",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "12:30"
+      ]
+     },
+     {
+      "jour": "2026-12-23",
+      "heures": [
+       "12:30"
+      ]
+     },
+     {
+      "jour": "2026-12-26",
+      "heures": [
+       "12:30"
+      ]
+     },
+     {
+      "jour": "2026-12-27",
+      "heures": [
+       "14:30"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/billie-a-la-croisee-des-mondes",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "10:05"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/billie-a-la-croisee-des-mondes",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "14:15"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "14:15"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2026-12-20-billie-a-la-croisee-des-mondes.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-billie-a-la-croisee-des-mondes.md",
+   "_events/auto/tunis-events-cinema/2026-12-20-billie-a-la-croisee-des-mondes.md"
+  ],
+  "jeune": false,
+  "presse": []
+ },
+ {
+  "titre": "Dune : Troisième partie",
+  "id": "dune-troisieme-partie",
+  "image": "assets/images/cf718e3ce060.webp",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-26"
+  ],
+  "salles": [
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2026-12-26"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-26",
+      "heures": [
+       "19:30"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/dune-troisieme-partie",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "17:45",
+       "20:45"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "11:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/dune-troisieme-partie",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "16:45",
+       "19:45",
+       "22:45"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "11:25"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2026-12-26-dune-troisieme-partie.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-dune-troisieme-partie-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-dune-troisieme-partie.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1170608"
+ },
+ {
+  "titre": "Astérix - Le Royaume de Nubie",
+  "id": "asterix-le-royaume-de-nubie",
+  "image": "assets/images/aec66595d2ef.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2026-12-19",
+   "2026-12-20"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/asterix-le-royaume-de-nubie",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "17:05"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/asterix-le-royaume-de-nubie",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "16:30"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "09:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-19-asterix-le-royaume-de-nubie-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-asterix-le-royaume-de-nubie.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1084728"
+ },
+ {
+  "titre": "HADOOTA / حدوتة",
+  "id": "hadoota",
+  "image": "assets/images/8e783c2c3351.jpg",
+  "imdb": "tt43638234",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/hadoota-%D8%AD%D8%AF%D9%88%D8%AA%D8%A9",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "23:45"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/hadoota-%D8%AD%D8%AF%D9%88%D8%AA%D8%A9",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "18:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-19-hadoota-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-hadoota.md"
+  ],
+  "wikidata": "Q142191539",
+  "letterboxd": "hadoota",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "HADOOTA / حدوتة au cinéma : 2 séances cette semaine à Pathé Tunis City. Prochaine séance mar. 17 nov. à 15:20.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Le chat chapeauté",
+  "id": "le-chat-chapeaute",
+  "image": "assets/images/2ad4e2f7d48a.jpg",
+  "imdb": "tt2321555",
+  "duree": null,
+  "genres": [
+   "Fantastique",
+   "Familial",
+   "Comédie"
+  ],
+  "festival": "",
+  "jours": [
+   "2026-12-19",
+   "2026-12-20"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/le-chat-chapeaute",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "12:25"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "12:25"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/le-chat-chapeaute",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "14:25"
+      ]
+     },
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "09:10",
+       "14:25"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-19-le-chat-chapeaute-pathe-tunis-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-19-le-chat-chapeaute.md"
+  ],
+  "wikidata": "Q122932991",
+  "letterboxd": "the-cat-in-the-hat-2026",
+  "age": "",
+  "tunisien": false,
+  "jeune": true,
+  "presse": [],
+  "synopsis": "Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1117898"
+ },
+ {
+  "titre": "Léo, le chant des océans",
+  "id": "leo-le-chant-des-oceans",
+  "image": "assets/images/f44118858e3f.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2026-12-20"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/leo-le-chant-des-oceans",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "09:45"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/leo-le-chant-des-oceans",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2026-12-20"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-20",
+      "heures": [
+       "09:10"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2026-12-20-leo-le-chant-des-oceans-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2026-12-20-leo-le-chant-des-oceans.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Vincent est le fils orphelin du dernier chanteur de baleines, dont le chant magique protégeait autrefois les océans. Hanté par la perte de ses parents, Vincent doute de ses propres capacités. Lorsque le monstrueux Léviathan s'échappe d'un iceberg en train de fondre, menaçant toute la vie marine, Vincent doit trouver son propre chant pour arrêter la menace.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/677558"
+ },
+ {
+  "titre": "A Day in the Life of Jo: Chapter Phaedra",
+  "id": "a-day-in-the-life-of-jo-chapter-phaedra",
+  "image": "assets/images/a9a1a27ccee3.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Cinéma ABC",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_mwljj3/a-day-in-the-life-of-jo-chapter-phaedra-1912-cinema-abc",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "14:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-a-day-in-the-life-of-jo-chapter-phaedra.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "A Day in the Life of Jo: Chapter Phaedra 19/12 at Cinéma ABC, December 2026. Event listed by Tunis Events.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Ali Zaoua, prince de la rue",
+  "id": "ali-zaoua-prince-de-la-rue",
+  "image": "assets/images/bd73f994c3ba.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Ciné-théâtre Le Rio",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_31oNdk/ali-zaoua-prince-de-la-rue-1912-cine-theatre-le-rio",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "16:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-ali-zaoua-prince-de-la-rue.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Ali Zaoua prince de la rue 19/12 at Ciné-théâtre Le Rio, December 2026. Event listed by Tunis Events.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Angry Birds 3 : La Grande Envolée",
+  "id": "angry-birds-3-la-grande-envolee",
+  "image": "assets/images/02055e7ec140.webp",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2026-12-25"
+  ],
+  "salles": [
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2026-12-25"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-25",
+      "heures": [
+       "12:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2026-12-25-angry-birds-3-la-grande-envolee.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1300926"
+ },
+ {
+  "titre": "Arrested Memory",
+  "id": "arrested-memory",
+  "image": "assets/images/8efcb323abd7.png",
+  "imdb": "tt38893248",
+  "duree": null,
+  "genres": [
+   "Comédie"
+  ],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Maison de la Culture Ibn Rachik",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_kX2lB3/arrested-memory-1912-maison-de-culture-ibn-rachik-tunis",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "19:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-arrested-memory.md"
+  ],
+  "wikidata": "Q141563553",
+  "letterboxd": "arrested-memory",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Arrested Memory is a 2026 action comedy film written and directed by Sabu. A co-production of Taiwan and Japan, it stars Ethan Juan, Hsieh Ying-xuan and Moon Lee.",
+  "synopsis_source": "Wikipédia",
+  "synopsis_url": "https://en.wikipedia.org/wiki/Arrested_Memory"
+ },
+ {
+  "titre": "Ces gens du Nil (The People and the Nile)",
+  "id": "ces-gens-du-nil-the-people-and-the-nile",
+  "image": "assets/images/a202319ff690.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Cinéma Le Colisée",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_mqGqB8/the-people-and-the-nile-1912-salle-colisee",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "19:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-ces-gens-du-nil-the-people-and-the-nile.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "The People and the Nile 19/12 at Salle Colisée, December 2026. Event listed by Tunis Events.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Congo Boy",
+  "id": "congo-boy",
+  "image": "assets/images/5c74d9d58803.png",
+  "imdb": "tt41592086",
+  "duree": null,
+  "genres": [
+   "Drame",
+   "Biopic"
+  ],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Carthage",
+    "lien": "https://tunis.events/en/events/ext_8LW293/congo-boy-1912-cinemadart",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "16:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-congo-boy.md"
+  ],
+  "wikidata": "Q139690162",
+  "letterboxd": "",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1666683"
+ },
+ {
+  "titre": "Elephants in the Fog (Les Éléphants dans la brume)",
+  "id": "elephants-in-the-fog-les-elephants-dans-la-brume",
+  "image": "assets/images/f2c000039ef6.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Cinéma ABC",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_krGlxm/les-elephants-dans-la-brume-cinema-abc",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "17:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-elephants-in-the-fog-les-elephants-dans-la-brume.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Dans un village népalais niché au cœur d’une forêt peuplée d’éléphants sauvages vit une communauté kinnar aussi vénérée que crainte pour ses pouvoirs de bénédiction et de malédiction. Pirati, l'une des mères de la communauté, rêve de s’échapper avec l’homme qu’elle aime.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1661926"
+ },
+ {
+  "titre": "Furies",
+  "id": "furies",
+  "image": "assets/images/aa4041b23916.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Salle Le 4ème Art",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_3xl7G3/furies-le-1912-salle-4eme-art",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "20:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-furies.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Furies le 19/12 at Salle 4ème Art, December 2026. Event listed by Tunis Events.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "I See Buildings Fall Like Lightning",
+  "id": "i-see-buildings-fall-like-lightning",
+  "image": "assets/images/e604e243a9c1.png",
+  "imdb": "tt38991615",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Salle Le 4ème Art",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_3OMeBk/i-see-buildings-fall-like-lightning-1912-salle-4eme-art",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "18:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-i-see-buildings-fall-like-lightning.md"
+  ],
+  "wikidata": "Q133825173",
+  "letterboxd": "",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1455247"
+ },
+ {
+  "titre": "Kafr Kassem",
+  "id": "kafr-kassem",
+  "image": "assets/images/86f145d9a19a.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Ciné-théâtre Le Rio",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_mdwlnk/kafr-kassem-1912-cine-theatre-le-rio",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "14:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-kafr-kassem.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Kafr Kassem 19/12 at Ciné-théâtre Le Rio, December 2026. Event listed by Tunis Events.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "La Perra",
+  "id": "la-perra",
+  "image": "assets/images/2e07ccf85c6c.png",
+  "imdb": "tt38468551",
+  "duree": null,
+  "genres": [
+   "Drame"
+  ],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Salle Le 4ème Art",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_kX2lz3/la-perra-1912-salle-4eme-art",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "14:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-la-perra.md"
+  ],
+  "wikidata": "Q139715296",
+  "letterboxd": "",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Sur une île isolée battue par les vents au large des côtes chiliennes, Silvia vit de la récolte d’algues et mène une existence paisible aux côtés de son compagnon. L’arrivée d’un chiot errant, Yuri, illumine son quotidien. Lorsque l’animal disparaît soudainement, un traumatisme d’enfance refait surface.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1550622"
+ },
+ {
+  "titre": "La seconde épouse",
+  "id": "la-seconde-epouse",
+  "image": "assets/images/d7334808fc24.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Cinéma ABC",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_8LWOM3/la-seconde-epouse-1912-cinema-abc",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "20:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-la-seconde-epouse.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "La seconde épouse 19/12 at Cinéma ABC, December 2026. Event listed by Tunis Events.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Le Caire 30 (Cairo 30)",
+  "id": "le-caire-30-cairo-30",
+  "image": "assets/images/05124d10e334.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Ciné-théâtre Le Rio",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_8JKBQk/cairo-30-1912-cine-theatre-le-rio",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "19:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-le-caire-30-cairo-30.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Cairo 30 19/12 at Ciné-théâtre Le Rio, December 2026. Event listed by Tunis Events.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Le monde",
+  "id": "le-monde",
+  "image": "assets/images/8f73ce782b79.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Carthage",
+    "lien": "https://tunis.events/en/events/ext_mnGdg3/le-monde-1912-cinemadart",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "19:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-le-monde.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Amanda et son mari Clay louent une luxueuse villa pour y passer le week-end avec leurs enfants Archie et Rose. Leurs vacances sont bientôt interrompues lorsque deux inconnus, G.H. et sa fille Ruth, débarquent chez eux la nuit, annonçant une mystérieuse cyberattaque et cherchant à se réfugier dans cette maison qu'ils prétendent leur appartenir.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/726209"
+ },
+ {
+  "titre": "Le Secret des mésanges",
+  "id": "le-secret-des-mesanges",
+  "image": "assets/images/d8a1c9b2abb2.avif",
+  "imdb": "tt29497084",
+  "duree": null,
+  "genres": [
+   "Animation"
+  ],
+  "festival": "",
+  "jours": [
+   "2026-12-23"
+  ],
+  "salles": [
+   {
+    "nom": "Institut français de Sousse",
+    "adresse": "Institut français de Sousse 15 rue Hamed Ghazali",
+    "lien": "https://www.institutfrancais-tunisie.com/details-agenda/?eventId=6562",
+    "source": "ift-pdf",
+    "source_nom": "Institut français de Tunisie (programme PDF)",
+    "jours": [
+     "2026-12-23"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-23",
+      "heures": [
+       "11:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/ift-pdf/2026-12-23-le-secret-des-mesanges.md"
+  ],
+  "wikidata": "Q136647519",
+  "letterboxd": "the-songbirds-secret",
+  "age": "Tous publics",
+  "tunisien": false,
+  "jeune": true,
+  "presse": [],
+  "synopsis": "Le Secret des mésanges est un film d'animation franco-belge réalisé par Antoine Lanciaux et sorti en 2025. Il utilise la technique du papier découpé.",
+  "synopsis_source": "Wikipédia",
+  "synopsis_url": "https://fr.wikipedia.org/wiki/Le_Secret_des_m%C3%A9sanges"
+ },
+ {
+  "titre": "Malika",
+  "id": "malika",
+  "image": "assets/images/c157bdf7fffb.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "L'Agora",
+    "adresse": "La Marsa",
+    "lien": "https://tunis.events/en/events/ext_mqGj68/malika-1912-lagora",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "15:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-malika.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : d’un bidonville de Nanterre jusqu’au Théâtre du Châtelet. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1562691"
+ },
+ {
+  "titre": "Nowhere to Lay My Eyes",
+  "id": "nowhere-to-lay-my-eyes",
+  "image": "assets/images/8715e5b96fcd.png",
+  "imdb": "tt43663820",
+  "duree": null,
+  "genres": [
+   "Drame"
+  ],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Carthage",
+    "lien": "https://tunis.events/en/events/ext_31oqPk/nowhere-to-lay-my-eyes-1912-cinemadart",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "21:15"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-nowhere-to-lay-my-eyes.md"
+  ],
+  "wikidata": "Q140473557",
+  "letterboxd": "nowhere-to-lay-my-eyes",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Nowhere to Lay My Eyes is a 2026 South Korean drama film written, produced, edited, scored and directed by Hong Sang-soo. It follows Sang-hee as she visits her mother with her younger brother, who has settled on Jeju Island with her stepfather.",
+  "synopsis_source": "Wikipédia",
+  "synopsis_url": "https://en.wikipedia.org/wiki/Nowhere_to_Lay_My_Eyes"
+ },
+ {
+  "titre": "Salvation",
+  "id": "salvation",
+  "image": "assets/images/435ac8a4490b.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Ciné Alhambra Zéphyr",
+    "adresse": "La Marsa",
+    "lien": "https://tunis.events/en/events/ext_mwlj03/salvation-1912-cine-alhambra-zephyr",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "19:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-salvation.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Deux villages turcs, l’un à flanc de montagne, l’autre dans la plaine. Quand les habitants du bas, exilés, décident de revenir sur leurs terres, des conflits ancestraux ressurgissent avec ceux du haut. Progressivement, croyances, paranoïa et luttes de pouvoir s’exacerbent, mettant en péril la fragile cohabitation des deux communautés.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1401106"
+ },
+ {
+  "titre": "Serpenti",
+  "id": "serpenti",
+  "image": "assets/images/a76d0883f836.png",
+  "imdb": "tt38574284",
+  "duree": null,
+  "genres": [
+   "Comédie",
+   "Drame"
+  ],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Ciné Alhambra Zéphyr",
+    "adresse": "La Marsa",
+    "lien": "https://tunis.events/en/events/ext_3xljy3/serpenti-1912-cine-alhambra-zephyr",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "16:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-serpenti.md"
+  ],
+  "wikidata": "Q141431657",
+  "letterboxd": "serpenti",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Serpenti 19/12 at Ciné Alhambra Zéphyr, December 2026. Event listed by Tunis Events.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Silence... on tourne",
+  "id": "silence-on-tourne",
+  "image": "assets/images/cfff05ee0e75.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Ciné Alhambra Zéphyr",
+    "adresse": "La Marsa",
+    "lien": "https://tunis.events/en/events/ext_krGJ9m/silenceon-tourne-1912-cine-alhambra-zephyr",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "21:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-silence-on-tourne.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Silence...on tourne 19/12 at Ciné Alhambra Zéphyr, December 2026. Event listed by Tunis Events.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "The Brink of Dreams",
+  "id": "the-brink-of-dreams",
+  "image": "assets/images/52cc6d779380.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Cinéma Le Colisée",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_k45Z4m/the-brink-of-dreams-1912-salle-colisee",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "16:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-the-brink-of-dreams.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Dans un village du sud de l’Égypte, une bande de jeunes filles se rebelle en formant une troupe de théâtre de rue. Rêvant de devenir comédiennes, danseuses et chanteuses, elles défient leurs familles coptes et les habitants de la région avec leurs performances audacieuses. Filmé sur 4 années, Les Filles du Nil suit le parcours de ces jeunes filles qui deviennent femmes.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1274823"
+ },
+ {
+  "titre": "The Lost Children of Tuam",
+  "id": "the-lost-children-of-tuam",
+  "image": "assets/images/e4bfef7559f8.png",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "L'Agora",
+    "adresse": "La Marsa",
+    "lien": "https://tunis.events/en/events/ext_k45LEm/the-lost-children-of-tuam-1912-lagora",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "21:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-the-lost-children-of-tuam.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Catherine Corless mène des recherches sur le foyer pour mères et enfants Bon Secours à Tuam, dans le comté de Galway. Elle met au jour que jusqu'à 796 enfants auraient été enterrés dans des tombes anonymes sur le site.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1522690"
+ },
+ {
+  "titre": "The Samurai and the Prisoner",
+  "id": "the-samurai-and-the-prisoner",
+  "image": "assets/images/2dad9326bf5a.png",
+  "imdb": "tt39602215",
+  "duree": null,
+  "genres": [
+   "Historique"
+  ],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Maison de la Culture Ibn Rachik",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_8JK5wk/the-samurai-and-the-prisonner-maison-de-culture-ibn-rachik-tunis",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "16:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-the-samurai-and-the-prisoner.md"
+  ],
+  "wikidata": "Q138024655",
+  "letterboxd": "the-samurai-and-the-prisoner",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Dans le Japon féodal, le seigneur Murashige se retranche dans son château et y fait prisonnier son ennemi, le stratège Kanbei, qu’il décide d’épargner. Au fil des saisons, des crimes inexpliqués viennent troubler l’ordre des lieux; Murashige mène l’enquête, mais se heurte chaque fois à une pièce manquante que seul Kanbei, depuis sa cellule, semble capable de déchiffrer.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1620313"
+ },
+ {
+  "titre": "The Village Next to Paradise",
+  "id": "the-village-next-to-paradise",
+  "image": "assets/images/a01a39a67aa4.png",
+  "imdb": "tt32046117",
+  "duree": null,
+  "genres": [],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "Institut français de Tunisie",
+    "adresse": "Tunis",
+    "lien": "https://tunis.events/en/events/ext_mnGld3/the-village-next-to-paradise-1912-ift-institut-francais-de-tunisie",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "15:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-the-village-next-to-paradise.md"
+  ],
+  "wikidata": "Q125422650",
+  "letterboxd": "the-village-next-to-paradise",
+  "age": "Tous publics",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Un petit village du désert somalien, torride et venteux. Mamargade, père célibataire, cumule les petits boulots pour offrir à son fils Cigaal une vie meilleure. Alors qu’elle vient de divorcer, sa sœur Araweelo revient vivre avec eux.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1012241"
+ },
+ {
+  "titre": "Trop c'est trop",
+  "id": "trop-c-est-trop",
+  "image": "assets/images/95fad679cb64.png",
+  "imdb": "tt39215141",
+  "duree": null,
+  "genres": [
+   "Documentaire"
+  ],
+  "festival": "jcc",
+  "jours": [
+   "2026-12-19"
+  ],
+  "salles": [
+   {
+    "nom": "L'Agora",
+    "adresse": "La Marsa",
+    "lien": "https://tunis.events/en/events/ext_mdwljk/trop-cest-trop-1912-lagora",
+    "source": "jcc-programme",
+    "source_nom": "Journées Cinématographiques de Carthage (programme des séances)",
+    "jours": [
+     "2026-12-19"
+    ],
+    "heures": [
+     {
+      "jour": "2026-12-19",
+      "heures": [
+       "19:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/jcc-programme/2026-12-19-trop-c-est-trop.md"
+  ],
+  "wikidata": "Q137860498",
+  "letterboxd": "enough-is-enough-2026",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Janvier 2025. Goma, capitale du Nord-Kivu en République démocratique du Congo, tombe aux mains des rebelles. Il n’a fallu que quatre jours au M23 pour vaincre l’armée congolaise, ainsi que celles du Kenya, de l’Ouganda, de la Tanzanie, du Malawi, de l’Afrique du Sud et du Burundi, sans oublier les mercenaires et milices, sous le regard attentif de la Monusco, la plus grande base des Nations …",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1599788"
+ }
+]
