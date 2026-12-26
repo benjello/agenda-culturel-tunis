@@ -1,0 +1,780 @@
+{
+ "date": "2026-12-26",
+ "corriges": 1,
+ "a_verifier": [
+  {
+   "fichier": "cine-360/2026-12-27-sahbek-rajel-3-3.md",
+   "source": "cine-360",
+   "titre": "Sahbek Rajel 3 / صاحبك راجل 3",
+   "date": "2026-12-27",
+   "lien": "https://www.facebook.com/100057029246724/posts/1714826953761596",
+   "problemes": [
+    "film sans horaire ni séance"
+   ]
+  },
+  {
+   "fichier": "fb-cr-medenine/2026-12-17-evenement.md",
+   "source": "fb-cr-medenine",
+   "titre": "برنامج دار الثقافة ميدون بمناسبة الاحتفال بعيد الثورة تحت شعار الثورة ذاكرة وطن و مسؤولية",
+   "date": "2026-12-17",
+   "lien": "https://www.facebook.com/100064635887783/posts/1637559335075247",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
+  },
+  {
+   "fichier": "fb-cr-sfax/2026-12-27-evenement.md",
+   "source": "fb-cr-sfax",
+   "titre": "تنظم دار الثقافة باب بحر والمركز الثقافي فسيفساء تظاهرة: وختامها...مسرح في دورتها الثالثة",
+   "date": "2026-12-27",
+   "lien": "https://www.facebook.com/100064570124353/posts/1630468719115450",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
+  },
+  {
+   "fichier": "ift-pdf/2027-01-21-09.md",
+   "source": "ift-pdf",
+   "titre": "09",
+   "date": "2027-01-21",
+   "lien": "https://www.institutfrancais-tunisie.com/wp-content/uploads/2026/12/CALENDRIER-01-2027.pdf",
+   "problemes": [
+    "titre vide ou illisible"
+   ]
+  },
+  {
+   "fichier": "ig-archivart/2026-12-23-a-loccasion-de-lexposition-look-for-a-while-le-temps-dun-reg.md",
+   "source": "ig-archivart",
+   "titre": "À l’occasion de l’exposition Look for a while Le temps d’un regard , Archivart invite les",
+   "date": "2026-12-23",
+   "lien": "https://www.instagram.com/p/Dg90u8NNGQX/",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
+  },
+  {
+   "fichier": "ig-archivart/2027-01-12-look-for-a-while-le-temps-dun-regard-reunissant-les-uvres-da.md",
+   "source": "ig-archivart",
+   "titre": "Look for a While Le temps d’un regard, réunissant les œuvres d’Amira M’timet et Sarah Laaj",
+   "date": "2027-01-12",
+   "lien": "https://www.instagram.com/p/DhDBWdGjQI9/",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
+  },
+  {
+   "fichier": "ig-galerie-insular/2026-11-20-la-galerie-insular-a-le-privilege-daccueillir-la-3eme-editio.md",
+   "source": "ig-galerie-insular",
+   "titre": "La Galerie Insular a le privilège d’accueillir la 3ème édition de Petit pays, je t’aime be",
+   "date": "2026-11-20",
+   "lien": "https://www.instagram.com/p/De7EOPYirHz/",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
+  },
+  {
+   "fichier": "ig-lart-rue/2026-12-25-6-16.md",
+   "source": "ig-lart-rue",
+   "titre": "خلال العطلة المدرسية تدعو جمعية الشارع فن الأطفال واليافعين من 6 إلى 16 سنة إلى اكتشاف قدر",
+   "date": "2026-12-25",
+   "lien": "https://www.instagram.com/p/Dg7G2sygpZB/",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
+  },
+  {
+   "fichier": "ig-le32bis/2026-11-06-designed-as-an-invitation-to-participate-this-exhibition-see.md",
+   "source": "ig-le32bis",
+   "titre": "Designed as an invitation to participate, this exhibition seeks to think equally with our",
+   "date": "2026-11-06",
+   "lien": "https://www.instagram.com/p/DfXUxr8CO9b/",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
+  },
+  {
+   "fichier": "ig-le32bis/2027-01-15-a-big-thank-you-to-everyone-who-came-to-visit-kids-of-the-wo.md",
+   "source": "ig-le32bis",
+   "titre": "A big thank you to everyone who came to visit 'Kids of the World, Unite!', an exhibition c",
+   "date": "2027-01-15",
+   "lien": "https://www.instagram.com/p/Df1qvHhiEGE/",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
+  }
+ ],
+ "granularite": {
+  "sources": {
+   "cine-360": {
+    "n": 2,
+    "precis": 1,
+    "pourcent": 50,
+    "defauts": [
+     {
+      "code": "film_sans_seance",
+      "texte": "film sans horaire ni séance",
+      "n": 1,
+      "exemple": "Sahbek Rajel 3 / صاحبك راجل 3"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 2
+     }
+    ]
+   },
+   "cine-agora": {
+    "n": 5,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lien_general",
+      "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
+      "n": 5,
+      "exemple": "Avengers: Doomsday"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 5
+     }
+    ]
+   },
+   "el-teatro": {
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lien_general",
+      "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
+      "n": 1,
+      "exemple": "Le Quatrième Humain"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 1
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 1
+     }
+    ]
+   },
+   "fb-cr-medenine": {
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 1,
+      "exemple": "برنامج دار الثقافة ميدون بمناسبة الاحتفال بعيد الثورة تحت شعار الثورة "
+     }
+    ],
+    "manques": []
+   },
+   "fb-cr-sfax": {
+    "n": 2,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 2,
+      "exemple": "المعرض المتوسطي للكتاب والنشر في دورته الأولى من 17 إلى 27 ديسمبر 2026"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     }
+    ]
+   },
+   "fb-cr-sousse": {
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 1,
+      "exemple": "دار الثقافة النفيضة"
+     }
+    ],
+    "manques": []
+   },
+   "fb-ift-facebook": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 2
+     }
+    ]
+   },
+   "ift-pdf": {
+    "n": 21,
+    "precis": 2,
+    "pourcent": 10,
+    "defauts": [
+     {
+      "code": "lien_general",
+      "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
+      "n": 19,
+      "exemple": "One Man Show de Mehdi Bachtarzi Touskié Tounsi"
+     },
+     {
+      "code": "expo_sans_fin",
+      "texte": "expo sans date de fin",
+      "n": 1,
+      "exemple": "A Performance et Vernissage"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 19
+     }
+    ]
+   },
+   "ig-agora-djerba": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
+   "ig-agorgi-gallery": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
+   "ig-archivart": {
+    "n": 5,
+    "precis": 4,
+    "pourcent": 80,
+    "defauts": [
+     {
+      "code": "expo_sans_fin",
+      "texte": "expo sans date de fin",
+      "n": 1,
+      "exemple": "Look for a While Le temps d’un regard, réunissant les œuvres d’Amira M"
+     }
+    ],
+    "manques": []
+   },
+   "ig-b7l9": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 2
+     }
+    ]
+   },
+   "ig-cite-sciences": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     }
+    ]
+   },
+   "ig-galerie-insular": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
+   "ig-hamdi-ryder": {
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 1,
+      "exemple": "26.12 Downtown Tunis"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     }
+    ]
+   },
+   "ig-jaou-tunis": {
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 1,
+      "exemple": "Jaou Tunis"
+     }
+    ],
+    "manques": []
+   },
+   "ig-la-boite": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
+   "ig-lart-rue": {
+    "n": 2,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 2,
+      "exemple": "I Ahmed Ben Abid, Unknown Sea"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 2
+     }
+    ]
+   },
+   "ig-le32bis": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
+   "ig-yosr-ben-ammar": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
+   "opera-tunis": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 2
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 2
+     }
+    ]
+   },
+   "presse-africanmanager": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 1
+     }
+    ]
+   },
+   "presse-kapitalis": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 2
+     }
+    ]
+   },
+   "presse-lapresse": {
+    "n": 2,
+    "precis": 1,
+    "pourcent": 50,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 1,
+      "exemple": "SAMSARA Festival à Zaghouan"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     },
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 2
+     }
+    ]
+   },
+   "presse-realites": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 1
+     }
+    ]
+   },
+   "presse-webdo": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     },
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 1
+     }
+    ]
+   },
+   "resident-advisor": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
+   "teskerti": {
+    "n": 26,
+    "precis": 26,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 26
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 26
+     }
+    ]
+   },
+   "tunis-events": {
+    "n": 25,
+    "precis": 22,
+    "pourcent": 88,
+    "defauts": [
+     {
+      "code": "expo_sans_fin",
+      "texte": "expo sans date de fin",
+      "n": 3,
+      "exemple": "Vision Board Workshop"
+     }
+    ],
+    "manques": []
+   },
+   "tunis-events-cinema": {
+    "n": 21,
+    "precis": 21,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 21
+     }
+    ]
+   }
+  },
+  "scrapers": {
+   "agora_seances": {
+    "n": 5,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lien_general",
+      "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
+      "n": 5,
+      "exemple": "Avengers: Doomsday"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 5
+     }
+    ]
+   },
+   "elteatro_programme": {
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lien_general",
+      "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
+      "n": 1,
+      "exemple": "Le Quatrième Humain"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 1
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 1
+     }
+    ]
+   },
+   "pdf_programme": {
+    "n": 21,
+    "precis": 2,
+    "pourcent": 10,
+    "defauts": [
+     {
+      "code": "lien_general",
+      "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
+      "n": 19,
+      "exemple": "One Man Show de Mehdi Bachtarzi Touskié Tounsi"
+     },
+     {
+      "code": "expo_sans_fin",
+      "texte": "expo sans date de fin",
+      "n": 1,
+      "exemple": "A Performance et Vernissage"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 19
+     }
+    ]
+   },
+   "facebook_programmes": {
+    "n": 8,
+    "precis": 3,
+    "pourcent": 38,
+    "defauts": [
+     {
+      "code": "film_sans_seance",
+      "texte": "film sans horaire ni séance",
+      "n": 1,
+      "exemple": "Sahbek Rajel 3 / صاحبك راجل 3"
+     },
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 4,
+      "exemple": "برنامج دار الثقافة ميدون بمناسبة الاحتفال بعيد الثورة تحت شعار الثورة "
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 4
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 2
+     }
+    ]
+   },
+   "instagram": {
+    "n": 23,
+    "precis": 18,
+    "pourcent": 78,
+    "defauts": [
+     {
+      "code": "expo_sans_fin",
+      "texte": "expo sans date de fin",
+      "n": 1,
+      "exemple": "Look for a While Le temps d’un regard, réunissant les œuvres d’Amira M"
+     },
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 4,
+      "exemple": "26.12 Downtown Tunis"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 6
+     }
+    ]
+   },
+   "presse": {
+    "n": 7,
+    "precis": 6,
+    "pourcent": 86,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 1,
+      "exemple": "SAMSARA Festival à Zaghouan"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 2
+     },
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 7
+     }
+    ]
+   },
+   "tunis_events": {
+    "n": 25,
+    "precis": 22,
+    "pourcent": 88,
+    "defauts": [
+     {
+      "code": "expo_sans_fin",
+      "texte": "expo sans date de fin",
+      "n": 3,
+      "exemple": "Vision Board Workshop"
+     }
+    ],
+    "manques": []
+   },
+   "teskerti": {
+    "n": 26,
+    "precis": 26,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 26
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 26
+     }
+    ]
+   },
+   "tunis_events_cinema": {
+    "n": 21,
+    "precis": 21,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 21
+     }
+    ]
+   },
+   "billetterie_sktech": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 2
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 2
+     }
+    ]
+   },
+   "resident_advisor": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   }
+  }
+ }
+}
