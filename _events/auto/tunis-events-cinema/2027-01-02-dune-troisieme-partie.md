@@ -1,0 +1,17 @@
+---
+title: "Dune : Troisième partie"
+date: 2027-01-02 21:00
+venue: "CinéMadart"
+address: "Rte de La Goulette, Site archéologique de Carthage, Carthage"
+ville: "tunis"
+category: "cinema"
+link: "https://tunis.events/events/mZrWWm/dune-troisieme-partie-cinemadart"
+source: "tunis-events-cinema"
+source_name: "tunis.events (cinéma)"
+image: "assets/images/083eb2cc87c8.jpg"
+film: true
+ajoute: "2026-12-31"
+auto: true
+---
+
+L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.

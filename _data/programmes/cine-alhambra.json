@@ -1,0 +1,38 @@
+{
+  "id": "cine-alhambra",
+  "nom": "Alhambra Zéphyr (La Marsa)",
+  "url": "https://www.facebook.com/cine.alhambra.zephyr",
+  "mis_a_jour": "2027-01-02",
+  "publications": [
+    {
+      "lien": "https://www.facebook.com/100064660932929/posts/1646178170880865",
+      "date": "2027-01-01",
+      "texte": "Au programme de ce premier week-end 2027 dans votre 𝑪𝙞𝒏𝙚́𝒎𝙖 𝑳'𝘼𝒍𝙝𝒂𝙢𝒃𝙧𝒂 La Marsa \"Zéphyr\" :\n🎬 Sahbek Rajel 3\n🎬 Hadouta\n 🕐 Ouverture des guichets de 14h30 à 21h30.\n🎟️ Prix : Orchestre 12,5DT - Balcon 15DT\nBilletterie en ligne sur Teskerti : https://teskerti.tn/category/cinema",
+      "images": [
+        "assets/programmes/cine-alhambra/da7648104a28.jpg"
+      ],
+      "ocr_facebook": "May be an image of text",
+      "ocr": "Lu ‏)مر‎ VOTRE WEEK-END CINEMA\nDU VEN. 01/01 AU DIM. 03/01/2027\nSAHBEK RAJEL 3\n3 ‏صاحبك راجلا‎\nVENDREDI 15HOO 21H00\nSAMEDI 14H30 17H45 21H00\nBILLETTERIE\n© OUVERTURE DES GUICHETS DE 14H30 À 21H30\nEN Ligne  LESKERTIm"
+    },
+    {
+      "lien": "https://www.facebook.com/100064660932929/posts/1644850387680310",
+      "date": "2026-12-31",
+      "texte": "🎬 2026, générique de fin.\nDans les premiers rôles : vous. Merci pour les fous rires, les silences retenus et le popcorn renversé dans le noir.\nLes lumières se rallument, juste le temps de changer d'année.\n\nPour 2027, nous vous souhaitons un scénario plein de belles surprises, un casting de gens que vous aimez et beaucoup de scènes à revoir. ✨\n\nBest Wishes 2027. See you at the movies!\n\nL'équipe du Cinéma L'Alhambra, La Marsa.\n\n#Alhambra #LaMarsa #Cinéma #BestWishes2027",
+      "images": [
+        "assets/programmes/cine-alhambra/7edf45e5b8c2.jpg"
+      ],
+      "ocr_facebook": "May be an image of lighting and text",
+      "ocr": ""
+    },
+    {
+      "lien": "https://www.facebook.com/100064660932929/posts/1640036331495049",
+      "date": "2026-12-27",
+      "texte": "À l'affiche du lundi 28 Décembre 2026 au lundi 04 Janvier 2027 dans votre 𝑪𝙞𝒏𝙚́𝒎𝙖 𝑳'𝘼𝒍𝙝𝒂𝙢𝒃𝙧𝒂 La Marsa \"Zéphyr\" :\n🎬 Sahbek Rajel 3\n🎬 Hadouta\n🕐  Ouverture des guichets de 14h30 à 21h30.\n🎟️ Prix : Orchestre 12,5DT - Balcon 15DT\nBilletterie en ligne sur Teskerti : https://teskerti.tn/category/cinema",
+      "images": [
+        "assets/programmes/cine-alhambra/e4503fe143bf.jpg"
+      ],
+      "ocr_facebook": "May be an image of ticket stub and text",
+      "ocr": "VOTRE SEMAINE"
+    }
+  ]
+}

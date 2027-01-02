@@ -1,0 +1,1188 @@
+[
+ {
+  "titre": "Sahbek Rajel 3 / صاحبك راجل 3",
+  "id": "sahbek-rajel-3-3",
+  "image": "assets/images/e009f82bd8cc.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2027-01-02",
+   "2027-01-03",
+   "2027-01-04",
+   "2027-01-05",
+   "2027-01-06",
+   "2027-01-07",
+   "2027-01-08",
+   "2027-01-09",
+   "2027-01-10"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Rte de La Goulette, Site archéologique de Carthage, Carthage",
+    "lien": "https://tunis.events/events/3Aozok/sahbek-rajel-3-cinemadart",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "13:40",
+       "16:00",
+       "18:30"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "13:40"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Cinéma Le Colisée",
+    "adresse": "R52J+3MQ, Av. Habib Bourguiba, Tunis, Tunis",
+    "lien": "https://tunis.events/events/mnMzZk/sahbek-rajel-3-cinema-le-colisee",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "14:45",
+       "17:15",
+       "19:45",
+       "22:15"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "10:00",
+       "12:15",
+       "14:45"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Cinéma Le Palace",
+    "adresse": "1001, Tunis République، 54 Ave Habib Bourguiba, Tunis 1001, Tunis",
+    "lien": "https://tunis.events/events/mwJGXk/sahbek-rajel-3-cinema-le-palace",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "15:00",
+       "17:30",
+       "20:00",
+       "22:30"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "10:00",
+       "12:30",
+       "15:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Institut français de Tunis",
+    "adresse": "20-22, avenue de Paris",
+    "lien": "https://www.institutfrancais-tunisie.com/details-agenda/?eventId=6584",
+    "source": "ift-pdf",
+    "source_nom": "Institut français de Tunisie (programme PDF)",
+    "jours": [
+     "2027-01-08"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-08",
+      "heures": [
+       "18:30"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03",
+     "2027-01-04",
+     "2027-01-05",
+     "2027-01-06",
+     "2027-01-07",
+     "2027-01-08",
+     "2027-01-09",
+     "2027-01-10"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "14:00",
+       "16:30",
+       "21:15"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "13:30",
+       "16:00",
+       "21:15"
+      ]
+     },
+     {
+      "jour": "2027-01-04",
+      "heures": [
+       "19:15",
+       "21:30"
+      ]
+     },
+     {
+      "jour": "2027-01-05",
+      "heures": [
+       "19:15",
+       "21:30"
+      ]
+     },
+     {
+      "jour": "2027-01-06",
+      "heures": [
+       "18:30"
+      ]
+     },
+     {
+      "jour": "2027-01-07",
+      "heures": [
+       "21:00"
+      ]
+     },
+     {
+      "jour": "2027-01-08",
+      "heures": [
+       "18:30",
+       "21:00"
+      ]
+     },
+     {
+      "jour": "2027-01-09",
+      "heures": [
+       "13:30",
+       "16:00",
+       "18:30"
+      ]
+     },
+     {
+      "jour": "2027-01-10",
+      "heures": [
+       "13:30",
+       "16:00",
+       "21:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/sahbek-rajel-3-%D8%B5%D8%A7%D8%AD%D8%A8%D9%83-%D8%B1%D8%A7%D8%AC%D9%84-3",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "13:55",
+       "14:35",
+       "15:00",
+       "15:45",
+       "16:40",
+       "17:20",
+       "17:50",
+       "18:30",
+       "19:30",
+       "20:05",
+       "20:40",
+       "21:15",
+       "22:20",
+       "22:50",
+       "23:30"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "09:30",
+       "10:15",
+       "11:10",
+       "11:50",
+       "12:15",
+       "13:00",
+       "13:55",
+       "14:35",
+       "15:00",
+       "15:45"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/sahbek-rajel-3-%D8%B5%D8%A7%D8%AD%D8%A8%D9%83-%D8%B1%D8%A7%D8%AC%D9%84-3",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "13:20",
+       "14:00",
+       "14:20",
+       "15:20",
+       "16:10",
+       "16:45",
+       "17:10",
+       "17:45",
+       "18:10",
+       "19:00",
+       "19:30",
+       "20:00",
+       "20:30",
+       "21:00",
+       "21:50",
+       "22:15",
+       "22:50",
+       "23:15",
+       "23:45"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "09:45",
+       "10:30",
+       "11:00",
+       "11:30",
+       "12:30",
+       "13:20",
+       "14:00",
+       "14:20",
+       "15:20"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2027-01-02-sahbek-rajel-3.md",
+   "_events/auto/ift-pdf/2027-01-08-sahbek-rajel-3.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-sahbek-rajel-3-3-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-sahbek-rajel-3-3.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-sahbek-rajel-3-cinema-le-colisee.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-sahbek-rajel-3-cinema-le-palace.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-sahbek-rajel-3.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "مهدي وعزوز لازال شرطيين وصديقين لا يفترقان، ومعهما تيتو وبخانو، يخوض الأربعة هذه المرة سلسلة من المغامرات الكوميدية والمواقف غير المتوقعة",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Dune : Troisième partie",
+  "id": "dune-troisieme-partie",
+  "image": "assets/images/a5b785d4fd15.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2027-01-02",
+   "2027-01-03",
+   "2027-01-06",
+   "2027-01-09"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Rte de La Goulette, Site archéologique de Carthage, Carthage",
+    "lien": "https://tunis.events/events/mZrWWm/dune-troisieme-partie-cinemadart",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "21:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Institut français de Tunis",
+    "adresse": "20-22, avenue de Paris",
+    "lien": "https://www.institutfrancais-tunisie.com/details-agenda/?eventId=6583",
+    "source": "ift-pdf",
+    "source_nom": "Institut français de Tunisie (programme PDF)",
+    "jours": [
+     "2027-01-06"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-06",
+      "heures": [
+       "18:30"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2027-01-06",
+     "2027-01-09"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-06",
+      "heures": [
+       "21:00"
+      ]
+     },
+     {
+      "jour": "2027-01-09",
+      "heures": [
+       "21:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/dune-troisieme-partie",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "20:05"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/dune-troisieme-partie",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "13:40",
+       "19:50"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "13:40"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2027-01-06-dune-troisieme-partie.md",
+   "_events/auto/ift-pdf/2027-01-06-dune-troisieme-partie.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-dune-troisieme-partie-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-dune-troisieme-partie-pathe-tunis-city.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-dune-troisieme-partie.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1170608"
+ },
+ {
+  "titre": "Avengers : Doomsday",
+  "id": "avengers-doomsday",
+  "image": "assets/images/571332cacb77.jpg",
+  "imdb": "tt21357150",
+  "duree": null,
+  "genres": [
+   "Science-fiction",
+   "Action",
+   "Aventure"
+  ],
+  "festival": "",
+  "jours": [
+   "2027-01-02",
+   "2027-01-03"
+  ],
+  "salles": [
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "18:30"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/avengers-doomsday",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "17:00",
+       "22:50"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "11:45"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/avengers-doomsday",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "14:40",
+       "16:45",
+       "19:00",
+       "22:00"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "11:35",
+       "14:40"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2027-01-03-avengers-doomsday.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-avengers-doomsday-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-avengers-doomsday.md"
+  ],
+  "wikidata": "Q113244839",
+  "letterboxd": "avengers-doomsday",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1003596"
+ },
+ {
+  "titre": "HADOOTA / حدوتة",
+  "id": "hadoota",
+  "image": "assets/images/bf5691960d73.jpg",
+  "imdb": "tt43638234",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2027-01-02",
+   "2027-01-03",
+   "2027-01-04"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Rte de La Goulette, Site archéologique de Carthage, Carthage",
+    "lien": "https://tunis.events/events/k4blD3/hadoota-cinemadart",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "16:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Cinéma Le Palace",
+    "adresse": "1001, Tunis République، 54 Ave Habib Bourguiba, Tunis 1001, Tunis",
+    "lien": "https://tunis.events/events/mE6Kn3/hadoota-cinema-le-palace",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-04"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-04",
+      "heures": [
+       "12:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/hadoota-%D8%AD%D8%AF%D9%88%D8%AA%D8%A9",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "22:55"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "10:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2027-01-02-hadoota.md",
+   "_events/auto/tunis-events-cinema/2027-01-03-hadoota.md",
+   "_events/auto/tunis-events-cinema/2027-01-04-hadoota.md"
+  ],
+  "wikidata": "Q142191539",
+  "letterboxd": "hadoota",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Hadoota, a 40-year-old thug, can’t remember the hiding place of an International artist he kidnapped. He resorts to hypnotherapy to retrieve this missing information. But in order to restore his memory, he needs to confront old enemies, past events, and most importantly… himself.",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "I play Rocky",
+  "id": "i-play-rocky",
+  "image": "assets/images/6174c043ccf3.jpg",
+  "imdb": "tt11995650",
+  "duree": null,
+  "genres": [
+   "Drame",
+   "Biopic"
+  ],
+  "festival": "",
+  "jours": [
+   "2027-01-02",
+   "2027-01-03"
+  ],
+  "salles": [
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2027-01-02"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "19:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/i-play-rocky",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "17:35",
+       "23:10"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/i-play-rocky",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "17:20",
+       "22:35"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "12:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2027-01-02-i-play-rocky.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-i-play-rocky-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-i-play-rocky.md"
+  ],
+  "wikidata": "Q136524973",
+  "letterboxd": "i-play-rocky",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1286656"
+ },
+ {
+  "titre": "JUMANJI : BIENVENUE DANS NOTRE MONDE",
+  "id": "jumanji-bienvenue-dans-notre-monde",
+  "image": "assets/images/d479abd1e91d.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2027-01-02",
+   "2027-01-03",
+   "2027-01-04"
+  ],
+  "salles": [
+   {
+    "nom": "Cinéma Le Palace",
+    "adresse": "1001, Tunis République، 54 Ave Habib Bourguiba, Tunis 1001, Tunis",
+    "lien": "https://tunis.events/events/8RgYRk/jumanji-bienvenue-dans-notre-monde-cinema-le-palace",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-04"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-04",
+      "heures": [
+       "10:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/jumanji-bienvenue-dans-notre-monde",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "15:00",
+       "20:15"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "09:50",
+       "12:25",
+       "15:00"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/jumanji-bienvenue-dans-notre-monde",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "13:50",
+       "16:25",
+       "20:00"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "11:10",
+       "13:50"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2027-01-02-jumanji-bienvenue-dans-notre-monde-pathe-azur-city.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-jumanji-bienvenue-dans-notre-monde.md",
+   "_events/auto/tunis-events-cinema/2027-01-04-jumanji-bienvenue-dans-notre-monde.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1260649"
+ },
+ {
+  "titre": "Angry Birds 3 - La grande envolée",
+  "id": "angry-birds-3-la-grande-envolee",
+  "image": "assets/images/406e5053cb27.jpg",
+  "imdb": "tt32557122",
+  "duree": null,
+  "genres": [
+   "Comédie"
+  ],
+  "festival": "",
+  "jours": [
+   "2027-01-02",
+   "2027-01-03"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/angry-birds-3-la-grande-envolee",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "14:50"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "09:40",
+       "14:50"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/angry-birds-3-la-grande-envolee",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "15:10"
+      ]
+     },
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "09:50",
+       "15:10"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2027-01-02-angry-birds-3-la-grande-envolee-pathe-tunis-city.md",
+   "_events/auto/tunis-events-cinema/2027-01-02-angry-birds-3-la-grande-envolee.md"
+  ],
+  "wikidata": "Q128809323",
+  "letterboxd": "the-angry-birds-movie-3",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1300926"
+ },
+ {
+  "titre": "Astérix - Le Royaume de Nubie",
+  "id": "asterix-le-royaume-de-nubie",
+  "image": "assets/images/aec66595d2ef.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2027-01-03"
+  ],
+  "salles": [
+   {
+    "nom": "Pathé Azur City",
+    "adresse": "Autoroute A1, entrée de Radès, 2098 Ben Arous",
+    "lien": "https://tunis.events/fr/cinema/asterix-le-royaume-de-nubie",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "09:45"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "Pathé Tunis City",
+    "adresse": "Centre Commercial Tunis City, 2032 Cebalat Ben Ammar",
+    "lien": "https://tunis.events/fr/cinema/asterix-le-royaume-de-nubie",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "11:55"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2027-01-03-asterix-le-royaume-de-nubie-pathe-tunis-city.md",
+   "_events/auto/tunis-events-cinema/2027-01-03-asterix-le-royaume-de-nubie.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1084728"
+ },
+ {
+  "titre": "Changer l'eau des fleurs",
+  "id": "changer-l-eau-des-fleurs",
+  "image": "assets/images/3950510a89b9.jpg",
+  "imdb": "tt29122074",
+  "duree": null,
+  "genres": [
+   "Drame"
+  ],
+  "festival": "",
+  "jours": [
+   "2027-01-04",
+   "2027-01-07",
+   "2027-01-10"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Rte de La Goulette, Site archéologique de Carthage, Carthage",
+    "lien": "https://tunis.events/events/8pQDok/changer-leau-des-fleurs-cinemadart",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-04"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-04",
+      "heures": [
+       "16:30"
+      ]
+     }
+    ]
+   },
+   {
+    "nom": "L'Agora Marsa",
+    "adresse": "La Marsa",
+    "lien": "https://www.lagoramarsa.tn/seances",
+    "source": "cine-agora",
+    "source_nom": "L'Agora (La Marsa)",
+    "jours": [
+     "2027-01-07",
+     "2027-01-10"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-07",
+      "heures": [
+       "18:30"
+      ]
+     },
+     {
+      "jour": "2027-01-10",
+      "heures": [
+       "18:30"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/cine-agora/2027-01-07-changer-l-eau-des-fleurs.md",
+   "_events/auto/tunis-events-cinema/2027-01-04-changer-l-eau-des-fleurs.md"
+  ],
+  "wikidata": "Q134499778",
+  "letterboxd": "violette-1",
+  "age": "",
+  "tunisien": false,
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1421967"
+ },
+ {
+  "titre": "Angry Birds : La grande envolée",
+  "id": "angry-birds-la-grande-envolee",
+  "image": "assets/images/759b84e220f8.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2027-01-03"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Rte de La Goulette, Site archéologique de Carthage, Carthage",
+    "lien": "https://tunis.events/events/3xORNm/angry-birds-la-grande-envolee-cinemadart",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-03"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-03",
+      "heures": [
+       "12:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2027-01-03-angry-birds-la-grande-envolee.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/1300926"
+ },
+ {
+  "titre": "ion des",
+  "id": "ion-des",
+  "image": "",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2027-01-27"
+  ],
+  "salles": [
+   {
+    "nom": "Médiathèque, Institut français de Sfax",
+    "adresse": "",
+    "lien": "https://www.institutfrancais-tunisie.com/wp-content/uploads/2026/12/CALENDRIER-01-2027.pdf",
+    "source": "ift-pdf",
+    "source_nom": "Institut français de Tunisie (programme PDF)",
+    "jours": [
+     "2027-01-27"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-27",
+      "heures": [
+       "15:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/ift-pdf/2027-01-27-ion-des.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "ion des ar le 21 RENCONTRE APOLLO GRILIL DRÔLES BÊTES kha, De Arn et Ant édés Salle Albert Camus 2017, 17h Centre de Entrée gratuite",
+  "synopsis_source": "",
+  "synopsis_url": ""
+ },
+ {
+  "titre": "Léo, le chant des océans",
+  "id": "leo-le-chant-des-oceans",
+  "image": "assets/images/0b4037aefae8.jpg",
+  "imdb": "",
+  "duree": null,
+  "genres": [],
+  "festival": "",
+  "jours": [
+   "2027-01-02"
+  ],
+  "salles": [
+   {
+    "nom": "CinéMadart",
+    "adresse": "Rte de La Goulette, Site archéologique de Carthage, Carthage",
+    "lien": "https://tunis.events/events/8B1XE3/leo-le-chant-des-oceans-cinemadart",
+    "source": "tunis-events-cinema",
+    "source_nom": "tunis.events (cinéma)",
+    "jours": [
+     "2027-01-02"
+    ],
+    "heures": [
+     {
+      "jour": "2027-01-02",
+      "heures": [
+       "12:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "fichiers": [
+   "_events/auto/tunis-events-cinema/2027-01-02-leo-le-chant-des-oceans.md"
+  ],
+  "jeune": false,
+  "presse": [],
+  "synopsis": "Vincent est le fils orphelin du dernier chanteur de baleines, dont le chant magique protégeait autrefois les océans. Hanté par la perte de ses parents, Vincent doute de ses propres capacités. Lorsque le monstrueux Léviathan s'échappe d'un iceberg en train de fondre, menaçant toute la vie marine, Vincent doit trouver son propre chant pour arrêter la menace.",
+  "synopsis_source": "TMDb",
+  "synopsis_url": "https://www.themoviedb.org/movie/677558"
+ }
+]
